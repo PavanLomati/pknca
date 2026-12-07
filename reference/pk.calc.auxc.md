@@ -11,7 +11,7 @@ pk.calc.auxc(
   conc,
   time,
   interval = c(0, Inf),
-  clast = pk.calc.clast.obs(conc, time, check = FALSE),
+  clast,
   lambda.z = NA,
   auc.type = c("AUClast", "AUCinf", "AUCall"),
   options = list(),
@@ -21,7 +21,8 @@ pk.calc.auxc(
   check = TRUE,
   fun_linear,
   fun_log,
-  fun_inf
+  fun_inf,
+  .clast_name = "clast"
 )
 
 pk.calc.auc(conc, time, ..., options = list())
@@ -69,7 +70,8 @@ pk.calc.aumc.all(conc, time, ..., options = list())
   The last concentration above the limit of quantification; this is used
   for AUCinf calculations. If provided as clast.obs (observed clast
   value, default), AUCinf is AUCinf,obs. If provided as clast.pred,
-  AUCinf is AUCinf,pred.
+  AUCinf is AUCinf,pred. If `clast` is not given, it is the observed
+  Clast after `conc.blq` and `conc.na` are applied.
 
 - lambda.z:
 
@@ -120,6 +122,11 @@ pk.calc.aumc.all(conc, time, ..., options = list())
 
   The function to use for extrapolation from the final measurement to
   infinite time (not required for AUC or AUMC functions).
+
+- .clast_name:
+
+  The name of `clast` in an error message: the argument as the calling
+  function names it (such as `clast.obs`)
 
 - ...:
 
