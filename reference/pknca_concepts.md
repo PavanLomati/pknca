@@ -37,6 +37,27 @@ report for at least one context; `"uncommon"` marks one that is
 calculated only when asked for by name. `"uncommon"` is the default, so
 a parameter registered without a tier is never selected automatically.
 
+The dosing patterns describe the interval a parameter is calculated for:
+
+- `"single"`:
+
+  A single dose, followed to the end of its profile.
+
+- `"first_dose"`:
+
+  The interval from the first dose of a repeated-dose regimen to the
+  second, such as Day 1 of a study with daily dosing.
+
+- `"multiple"`:
+
+  An interval between two doses of a repeated-dose regimen, without
+  assuming steady state. `"first_dose"` describes the first such
+  interval more closely, because nothing was given before it.
+
+- `"steady_state"`:
+
+  An interval at steady state.
+
 ## Route synonyms
 
 `pknca_routes(synonyms = TRUE)` returns a data.frame with one row per
@@ -44,7 +65,10 @@ spelling and the columns
 
 - `synonym`: The spelling, in lower case with single spaces, as it may
   appear in data (for example `"po"`, `"intravenous bolus"`). It
-  includes the common abbreviations and the CDISC SDTM `ROUTE`
+  includes the common abbreviations, with and without periods (`"s.c."`,
+  `"i.m."`, `"p.o."`, `"i.v."`), routes followed by "injection"
+  (`"sc injection"`, `"intramuscular injection"`; `"iv injection"` and
+  `"intravenous injection"` are boluses), and the CDISC SDTM `ROUTE`
   controlled terminology terms that are extravascular or intravascular
   routes.
 
