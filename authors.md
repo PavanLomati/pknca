@@ -14,6 +14,12 @@
 
 - **Natalie Sang**. Contributor.
 
+- **Saumya Singh**. Contributor.
+
+- **Mark Papich**. Data contributor.
+  [](https://orcid.org/0000-0002-7591-7898)  
+  contributed the horseshoe_crab_enrofloxacin data
+
 ## Citation
 
 Source:

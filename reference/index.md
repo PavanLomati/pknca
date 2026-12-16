@@ -327,6 +327,10 @@
   [`group_vars(`*`<PKNCAresults>`*`)`](https://humanpred.github.io/pknca/reference/group_vars.PKNCAconc.md)
   : Get grouping variables for a PKNCA object
 
+- [`horseshoe_crab_enrofloxacin`](https://humanpred.github.io/pknca/reference/horseshoe_crab_enrofloxacin.md)
+  : Enrofloxacin and ciprofloxacin concentrations in Atlantic horseshoe
+  crabs
+
 - [`inner_join(`*`<PKNCAresults>`*`)`](https://humanpred.github.io/pknca/reference/inner_join.PKNCAresults.md)
   [`left_join(`*`<PKNCAresults>`*`)`](https://humanpred.github.io/pknca/reference/inner_join.PKNCAresults.md)
   [`right_join(`*`<PKNCAresults>`*`)`](https://humanpred.github.io/pknca/reference/inner_join.PKNCAresults.md)
@@ -685,7 +689,8 @@
   : Mark a formalsmap entry as coming from the reference interval
 
 - [`pknca_unit_conversion()`](https://humanpred.github.io/pknca/reference/pknca_unit_conversion.md)
-  : Perform unit conversion (if possible) on PKNCA results
+  : Assign units to PKNCA results and convert them to the preferred
+  units
 
 - [`pknca_unit_reconcile_factor()`](https://humanpred.github.io/pknca/reference/pknca_unit_reconcile_factor.md)
   : Find the conversion factor between two units, when there is one
