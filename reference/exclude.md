@@ -48,6 +48,11 @@ logical vector equivalent to `mask` or a character vector with the
 reason text given when data should be excluded or `NA_character_` when
 the data should be included (for the current exclusion test).
 
+On a `PKNCAresults` object, exclusions on a reference interval's
+parameter propagate to any secondary parameters (such as
+bioavailability, renal clearance, or parameter ratios) that reference
+it, with a reason naming the reference parameter and interval.
+
 ## Methods (by class)
 
 - `exclude(default)`: The general case for data exclusion
@@ -71,7 +76,7 @@ exclude(myconc,
         mask=c(TRUE, rep(FALSE, 6)))
 #> Formula for concentration:
 #>  conc ~ time | subject
-#> <environment: 0x5c73a5963e10>
+#> <environment: 0x55f9748aa628>
 #> Data are dense PK.
 #> With 1 subjects defined in the 'subject' column.
 #> Nominal time column is not specified.

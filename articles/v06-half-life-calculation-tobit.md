@@ -68,10 +68,11 @@ With Tobit regression, the method is generally similar to the semi-log
 regression with two changes. The first change is that concentrations
 below the LLOQ are retained in the estimate as left-censored values. The
 second change is that the adjusted r-squared is not possible to
-calculate when including points below the LLOQ, so the residual standard
-deviation of the Tobit fit is minimized instead. Neither
-`adj.r.squared.factor` nor `r.squared.factor` applies to
-`hl_method = "tobit"`.
+calculate when including points below the LLOQ, so the adjusted residual
+standard deviation of the Tobit fit (`adj.tobit.residual`) is minimized
+instead. Neither `adj.r.squared.factor` nor `r.squared.factor` applies
+to `hl_method = "tobit"`; its tolerance is `adj.tobit.residual.factor`
+(default 0, the exact best set).
 
 The selection method below results in effectively the same estimates for
 half-life when all points are above the LLOQ and improved estimates for
@@ -87,25 +88,37 @@ The steps for Tobit regression are:
     below the LLOQ anywhere within the set are retained and treated as
     left-censored, and a set is only fit if it includes at least
     `min.hl.points` concentrations above the LLOQ (concentrations below
-    the LLOQ do not count toward the minimum). Each fit is estimated by
-    maximum likelihood with
+    the LLOQ do not count toward the minimum). A set also needs more
+    than 2 points at or before T_(last), without which its adjusted
+    residual (`adj.tobit.residual`, see below) is undefined and it
+    cannot be selected. Each fit is estimated by maximum likelihood with
     [`stats::optim()`](https://rdrr.io/r/stats/optim.html) (method
     `"BFGS"` with the analytic gradient); the `tobit_optim_control`
     option passes control parameters to the optimizer.
-3.  Select the best half-life with the following criteria, in order:
-    1.  Sets of points where the $`\lambda_z`$ value (slope for the
-        half-life line) is not positive are removed from consideration;
-        in other words, the half-life slope must be decreasing.
-    2.  Among the remaining sets, select the set minimizing
-        `tobit.residual * n_points ^ tobit_n_points_penalty`, where
-        `tobit.residual` is the residual standard deviation of the Tobit
-        fit on the log-concentration scale and `n_points` is the number
-        of points in the set. The `tobit_n_points_penalty` option
-        (default 0) sets the penalty on the number of points; with the
-        default of 0, the set with the smallest Tobit residual is
-        selected.
-    3.  If more than one set ties on the selection criterion, select the
-        set with the most points included.
+3.  Select the best half-life with the following criteria, in order (the
+    same order as the semi-log regression):
+    1.  Sets of points where `adj.tobit.residual` is `NA` (at most 2
+        points at or before T_(last)) are removed from consideration.
+    2.  Keep the set with the smallest
+        `adj.tobit.residual * n ^ (-tobit_n_points_penalty)` over all
+        remaining sets, whatever their $`\lambda_z`$, and every set
+        strictly within `adj.tobit.residual.factor` of it, where
+        `adj.tobit.residual = tobit.residual * sqrt((n_tlast - 1) / (n_tlast - 2))`
+        adjusts the residual standard deviation of the Tobit fit on the
+        log-concentration scale using the square root of the adjusted
+        r-squared degrees-of-freedom factor (`n_tlast` is the number of
+        points in the set at or before T_(last), or all points in the
+        set when T_(last) is `NA`), and `n` (`lambda.z.n.points`) is the
+        total number of points in the set. The `tobit_n_points_penalty`
+        option (default 0, must be non-negative) controls any additional
+        preference for larger windows: 0 is neutral (selecting on
+        `adj.tobit.residual` directly) and positive values favor larger
+        windows.
+    3.  Among those, sets where the $`\lambda_z`$ value (slope for the
+        half-life line) is not positive are removed; in other words, the
+        half-life slope must be decreasing. If none remain, no half-life
+        is calculated.
+    4.  Select the remaining set with the most points included.
 
 ## Comparison of Tobit and semi-log regression
 
@@ -318,14 +331,16 @@ as.data.frame(o_result)[, c("PPTESTCD", "PPORRES")]
 ### Controlling Tobit point selection
 
 The `tobit_n_points_penalty` option controls how the number of points
-influences window selection. With the default value of 0 the window with
-the smallest Tobit residual is selected. Positive values penalize larger
-windows, requiring them to have a meaningfully lower residual to be
-preferred.
+(`n = lambda.z.n.points`) influences window selection in the criterion
+`adj.tobit.residual * n ^ (-tobit_n_points_penalty)`. With the default
+value of 0 the criterion is neutral on point count beyond the
+degrees-of-freedom adjustment in `adj.tobit.residual`, selecting the
+window with the smallest adjusted Tobit residual. Positive values favor
+larger windows.
 
 ``` r
 
-# Penalise larger windows slightly
+# Favor larger windows
 PKNCA.options(tobit_n_points_penalty = 0.5)
 PKNCA.options(default = TRUE)  # reset
 ```
@@ -343,4 +358,22 @@ unusual concentration-time profiles.
 # Increase the maximum number of iterations
 PKNCA.options(tobit_optim_control = list(maxit = 1000))
 PKNCA.options(default = TRUE)  # reset
+```
+
+### Excluding poor Tobit fits
+
+The half-life r-squared exclusion rules do not apply to Tobit results;
+the Tobit rules are
+[`exclude_nca_max.hl.tobit.residual()`](https://humanpred.github.io/pknca/reference/exclude_nca.md)
+and
+[`exclude_nca_max.hl.adj.tobit.residual()`](https://humanpred.github.io/pknca/reference/exclude_nca.md),
+which exclude the half-life and the parameters that depend on it when
+the residual standard deviation is above a threshold (see
+[`vignette("v07-post-processing")`](https://humanpred.github.io/pknca/articles/v07-post-processing.md)).
+Their default threshold, `NA`, excludes nothing. Each half-life rule
+stops with an error on results fitted by the other method.
+
+``` r
+
+exclude(o_result, FUN = exclude_nca_max.hl.adj.tobit.residual(0.3))
 ```
