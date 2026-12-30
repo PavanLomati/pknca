@@ -90,6 +90,9 @@ get.interval.cols()
 #> $start$selection
 #> list()
 #> 
+#> $start$by_route
+#> list()
+#> 
 #> 
 #> $end
 #> $end$FUN
@@ -138,6 +141,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $end$selection
+#> list()
+#> 
+#> $end$by_route
 #> list()
 #> 
 #> 
@@ -190,6 +196,9 @@ get.interval.cols()
 #> $auclast$selection
 #> list()
 #> 
+#> $auclast$by_route
+#> list()
+#> 
 #> 
 #> $auclast_se
 #> $auclast_se$FUN
@@ -238,6 +247,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $auclast_se$selection
+#> list()
+#> 
+#> $auclast_se$by_route
 #> list()
 #> 
 #> 
@@ -290,6 +302,9 @@ get.interval.cols()
 #> $auclast_df$selection
 #> list()
 #> 
+#> $auclast_df$by_route
+#> list()
+#> 
 #> 
 #> $aucall
 #> $aucall$FUN
@@ -338,6 +353,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aucall$selection
+#> list()
+#> 
+#> $aucall$by_route
 #> list()
 #> 
 #> 
@@ -390,6 +408,9 @@ get.interval.cols()
 #> $aucall_se$selection
 #> list()
 #> 
+#> $aucall_se$by_route
+#> list()
+#> 
 #> 
 #> $aucall_df
 #> $aucall_df$FUN
@@ -438,6 +459,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aucall_df$selection
+#> list()
+#> 
+#> $aucall_df$by_route
 #> list()
 #> 
 #> 
@@ -495,6 +519,9 @@ get.interval.cols()
 #> $aumclast$selection
 #> list()
 #> 
+#> $aumclast$by_route
+#> list()
+#> 
 #> 
 #> $aumclast_se
 #> $aumclast_se$FUN
@@ -543,6 +570,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aumclast_se$selection
+#> list()
+#> 
+#> $aumclast_se$by_route
 #> list()
 #> 
 #> 
@@ -595,6 +625,9 @@ get.interval.cols()
 #> $aumclast_df$selection
 #> list()
 #> 
+#> $aumclast_df$by_route
+#> list()
+#> 
 #> 
 #> $aumcall
 #> $aumcall$FUN
@@ -643,6 +676,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aumcall$selection
+#> list()
+#> 
+#> $aumcall$by_route
 #> list()
 #> 
 #> 
@@ -695,6 +731,9 @@ get.interval.cols()
 #> $aumcall_se$selection
 #> list()
 #> 
+#> $aumcall_se$by_route
+#> list()
+#> 
 #> 
 #> $aumcall_df
 #> $aumcall_df$FUN
@@ -743,6 +782,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aumcall_df$selection
+#> list()
+#> 
+#> $aumcall_df$by_route
 #> list()
 #> 
 #> 
@@ -807,6 +849,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aucint.last$selection
+#> list()
+#> 
+#> $aucint.last$by_route
 #> list()
 #> 
 #> $aucint.last$historical_names
@@ -876,6 +921,9 @@ get.interval.cols()
 #> $aucint.all$selection
 #> list()
 #> 
+#> $aucint.all$by_route
+#> list()
+#> 
 #> $aucint.all$historical_names
 #> [1] "aucint.all.dose"
 #> 
@@ -943,6 +991,9 @@ get.interval.cols()
 #> $aumcint.last$selection
 #> list()
 #> 
+#> $aumcint.last$by_route
+#> list()
+#> 
 #> $aumcint.last$historical_names
 #> [1] "aumcint.last.dose"
 #> 
@@ -1008,6 +1059,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aumcint.all$selection
+#> list()
+#> 
+#> $aumcint.all$by_route
 #> list()
 #> 
 #> $aumcint.all$historical_names
@@ -1088,6 +1142,9 @@ get.interval.cols()
 #> [1] "iv_bolus"
 #> 
 #> 
+#> $aucivint.last$by_route
+#> list()
+#> 
 #> 
 #> $aucivint.all
 #> $aucivint.all$FUN
@@ -1163,6 +1220,9 @@ get.interval.cols()
 #> [1] "iv_bolus"
 #> 
 #> 
+#> $aucivint.all$by_route
+#> list()
+#> 
 #> 
 #> $aucivpbext.int.last
 #> $aucivpbext.int.last$FUN
@@ -1216,6 +1276,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aucivpbext.int.last$selection
+#> list()
+#> 
+#> $aucivpbext.int.last$by_route
 #> list()
 #> 
 #> $aucivpbext.int.last$historical_names
@@ -1274,6 +1337,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aucivpbext.int.all$selection
+#> list()
+#> 
+#> $aucivpbext.int.all$by_route
 #> list()
 #> 
 #> $aucivpbext.int.all$historical_names
@@ -1354,6 +1420,9 @@ get.interval.cols()
 #> [1] "iv_bolus"
 #> 
 #> 
+#> $aumcivint.last$by_route
+#> list()
+#> 
 #> 
 #> $aumcivint.all
 #> $aumcivint.all$FUN
@@ -1429,6 +1498,9 @@ get.interval.cols()
 #> [1] "iv_bolus"
 #> 
 #> 
+#> $aumcivint.all$by_route
+#> list()
+#> 
 #> 
 #> $c0
 #> $c0$FUN
@@ -1477,6 +1549,9 @@ get.interval.cols()
 #> [1] "common"
 #> 
 #> $c0$selection
+#> list()
+#> 
+#> $c0$by_route
 #> list()
 #> 
 #> 
@@ -1529,6 +1604,9 @@ get.interval.cols()
 #> $cmax$selection
 #> list()
 #> 
+#> $cmax$by_route
+#> list()
+#> 
 #> 
 #> $cmin
 #> $cmin$FUN
@@ -1577,6 +1655,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $cmin$selection
+#> list()
+#> 
+#> $cmin$by_route
 #> list()
 #> 
 #> 
@@ -1629,6 +1710,9 @@ get.interval.cols()
 #> $tmax$selection
 #> list()
 #> 
+#> $tmax$by_route
+#> list()
+#> 
 #> 
 #> $tmin
 #> $tmin$FUN
@@ -1677,6 +1761,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $tmin$selection
+#> list()
+#> 
+#> $tmin$by_route
 #> list()
 #> 
 #> 
@@ -1729,6 +1816,9 @@ get.interval.cols()
 #> $tlast$selection
 #> list()
 #> 
+#> $tlast$by_route
+#> list()
+#> 
 #> 
 #> $tfirst
 #> $tfirst$FUN
@@ -1779,6 +1869,9 @@ get.interval.cols()
 #> $tfirst$selection
 #> list()
 #> 
+#> $tfirst$by_route
+#> list()
+#> 
 #> 
 #> $clast.obs
 #> $clast.obs$FUN
@@ -1827,6 +1920,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $clast.obs$selection
+#> list()
+#> 
+#> $clast.obs$by_route
 #> list()
 #> 
 #> 
@@ -1895,6 +1991,9 @@ get.interval.cols()
 #> $cl.last$selection
 #> list()
 #> 
+#> $cl.last$by_route
+#> list()
+#> 
 #> 
 #> $cl.all
 #> $cl.all$FUN
@@ -1961,6 +2060,9 @@ get.interval.cols()
 #> $cl.all$selection
 #> list()
 #> 
+#> $cl.all$by_route
+#> list()
+#> 
 #> 
 #> $cl.int.all
 #> $cl.int.all$FUN
@@ -2014,6 +2116,9 @@ get.interval.cols()
 #> $cl.int.all$selection$dosing
 #> [1] "steady_state"
 #> 
+#> 
+#> $cl.int.all$by_route
+#> list()
 #> 
 #> 
 #> $cl.int.last
@@ -2069,6 +2174,9 @@ get.interval.cols()
 #> [1] "steady_state"
 #> 
 #> 
+#> $cl.int.last$by_route
+#> list()
+#> 
 #> 
 #> $cl.ivint.all
 #> $cl.ivint.all$FUN
@@ -2123,6 +2231,9 @@ get.interval.cols()
 #> [1] "steady_state"
 #> 
 #> 
+#> $cl.ivint.all$by_route
+#> list()
+#> 
 #> 
 #> $cl.ivint.last
 #> $cl.ivint.last$FUN
@@ -2176,6 +2287,9 @@ get.interval.cols()
 #> $cl.ivint.last$selection$dosing
 #> [1] "steady_state"
 #> 
+#> 
+#> $cl.ivint.last$by_route
+#> list()
 #> 
 #> 
 #> $mrt.last
@@ -2246,6 +2360,9 @@ get.interval.cols()
 #> $mrt.last$selection
 #> list()
 #> 
+#> $mrt.last$by_route
+#> list()
+#> 
 #> 
 #> $mrt.all
 #> $mrt.all$FUN
@@ -2299,6 +2416,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $mrt.all$selection
+#> list()
+#> 
+#> $mrt.all$by_route
 #> list()
 #> 
 #> 
@@ -2356,6 +2476,9 @@ get.interval.cols()
 #> $mrt.int.all$selection
 #> list()
 #> 
+#> $mrt.int.all$by_route
+#> list()
+#> 
 #> 
 #> $mrt.int.last
 #> $mrt.int.last$FUN
@@ -2411,59 +2534,7 @@ get.interval.cols()
 #> $mrt.int.last$selection
 #> list()
 #> 
-#> 
-#> $mrt.iv.last
-#> $mrt.iv.last$FUN
-#> [1] "pk.calc.mrt.iv"
-#> 
-#> $mrt.iv.last$FUN_sparse
-#> [1] NA
-#> 
-#> $mrt.iv.last$values
-#> [1] FALSE  TRUE
-#> 
-#> $mrt.iv.last$unit_type
-#> [1] "time"
-#> 
-#> $mrt.iv.last$pretty_name
-#> [1] "MRT (for IV dosing, based on AUClast)"
-#> 
-#> $mrt.iv.last$desc
-#> [1] "IV MRT, AUClast/AUMClast"
-#> 
-#> $mrt.iv.last$formalsmap
-#> $mrt.iv.last$formalsmap$auc
-#> [1] "auclast"
-#> 
-#> $mrt.iv.last$formalsmap$aumc
-#> [1] "aumclast"
-#> 
-#> 
-#> $mrt.iv.last$formalsmap_sparse
-#> list()
-#> 
-#> $mrt.iv.last$depends
-#> [1] "auclast"  "aumclast"
-#> 
-#> $mrt.iv.last$datatype
-#> [1] "interval"
-#> 
-#> $mrt.iv.last$pptestcd_cdisc
-#> [1] "MRTIBLST"
-#> 
-#> $mrt.iv.last$pptest_cdisc
-#> [1] "MRT Intravasc to Last Nonzero Conc"
-#> 
-#> $mrt.iv.last$formula
-#> [1] "$MRT_{\\text{iv,last}} = \\frac{AUMC_{\\text{last}}}{AUC_{\\text{last}}} - \\text{MIT}$"
-#> 
-#> $mrt.iv.last$formula_note
-#> NULL
-#> 
-#> $mrt.iv.last$tier
-#> [1] "uncommon"
-#> 
-#> $mrt.iv.last$selection
+#> $mrt.int.last$by_route
 #> list()
 #> 
 #> 
@@ -2521,6 +2592,9 @@ get.interval.cols()
 #> $mrt.ivint.all$selection
 #> list()
 #> 
+#> $mrt.ivint.all$by_route
+#> list()
+#> 
 #> 
 #> $mrt.ivint.last
 #> $mrt.ivint.last$FUN
@@ -2574,6 +2648,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $mrt.ivint.last$selection
+#> list()
+#> 
+#> $mrt.ivint.last$by_route
 #> list()
 #> 
 #> 
@@ -2645,59 +2722,7 @@ get.interval.cols()
 #> $vss.last$selection
 #> list()
 #> 
-#> 
-#> $vss.iv.last
-#> $vss.iv.last$FUN
-#> [1] "pk.calc.vss"
-#> 
-#> $vss.iv.last$FUN_sparse
-#> [1] NA
-#> 
-#> $vss.iv.last$values
-#> [1] FALSE  TRUE
-#> 
-#> $vss.iv.last$unit_type
-#> [1] "volume"
-#> 
-#> $vss.iv.last$pretty_name
-#> [1] "Vss (for IV dosing, based on AUClast)"
-#> 
-#> $vss.iv.last$desc
-#> [1] "IV Vss, calc from AUClast"
-#> 
-#> $vss.iv.last$formalsmap
-#> $vss.iv.last$formalsmap$cl
-#> [1] "cl.last"
-#> 
-#> $vss.iv.last$formalsmap$mrt
-#> [1] "mrt.iv.last"
-#> 
-#> 
-#> $vss.iv.last$formalsmap_sparse
-#> list()
-#> 
-#> $vss.iv.last$depends
-#> [1] "cl.last"     "mrt.iv.last"
-#> 
-#> $vss.iv.last$datatype
-#> [1] "interval"
-#> 
-#> $vss.iv.last$pptestcd_cdisc
-#> [1] "VSSIVLST"
-#> 
-#> $vss.iv.last$pptest_cdisc
-#> [1] "Vss (for IV dosing, based on AUClast)"
-#> 
-#> $vss.iv.last$formula
-#> [1] "$V_{ss,\\text{iv,last}} = CL_{\\text{last}} \\cdot MRT_{\\text{iv,last}}$"
-#> 
-#> $vss.iv.last$formula_note
-#> NULL
-#> 
-#> $vss.iv.last$tier
-#> [1] "uncommon"
-#> 
-#> $vss.iv.last$selection
+#> $vss.last$by_route
 #> list()
 #> 
 #> 
@@ -2755,6 +2780,9 @@ get.interval.cols()
 #> $vss.all$selection
 #> list()
 #> 
+#> $vss.all$by_route
+#> list()
+#> 
 #> 
 #> $vss.int.all
 #> $vss.int.all$FUN
@@ -2808,6 +2836,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $vss.int.all$selection
+#> list()
+#> 
+#> $vss.int.all$by_route
 #> list()
 #> 
 #> 
@@ -2865,6 +2896,9 @@ get.interval.cols()
 #> $vss.int.last$selection
 #> list()
 #> 
+#> $vss.int.last$by_route
+#> list()
+#> 
 #> 
 #> $vss.ivint.all
 #> $vss.ivint.all$FUN
@@ -2918,6 +2952,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $vss.ivint.all$selection
+#> list()
+#> 
+#> $vss.ivint.all$by_route
 #> list()
 #> 
 #> 
@@ -2975,6 +3012,9 @@ get.interval.cols()
 #> $vss.ivint.last$selection
 #> list()
 #> 
+#> $vss.ivint.last$by_route
+#> list()
+#> 
 #> 
 #> $cav.last
 #> $cav.last$FUN
@@ -3025,6 +3065,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $cav.last$selection
+#> list()
+#> 
+#> $cav.last$by_route
 #> list()
 #> 
 #> $cav.last$historical_names
@@ -3082,6 +3125,9 @@ get.interval.cols()
 #> $cav.int.last$selection
 #> list()
 #> 
+#> $cav.int.last$by_route
+#> list()
+#> 
 #> 
 #> $cav.int.all
 #> $cav.int.all$FUN
@@ -3132,6 +3178,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $cav.int.all$selection
+#> list()
+#> 
+#> $cav.int.all$by_route
 #> list()
 #> 
 #> 
@@ -3186,6 +3235,9 @@ get.interval.cols()
 #> $cav.all$selection
 #> list()
 #> 
+#> $cav.all$by_route
+#> list()
+#> 
 #> 
 #> $cav.ivint.last
 #> $cav.ivint.last$FUN
@@ -3238,6 +3290,9 @@ get.interval.cols()
 #> $cav.ivint.last$selection
 #> list()
 #> 
+#> $cav.ivint.last$by_route
+#> list()
+#> 
 #> 
 #> $cav.ivint.all
 #> $cav.ivint.all$FUN
@@ -3288,6 +3343,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $cav.ivint.all$selection
+#> list()
+#> 
+#> $cav.ivint.all$by_route
 #> list()
 #> 
 #> 
@@ -3344,6 +3402,9 @@ get.interval.cols()
 #> [1] "multiple"     "steady_state"
 #> 
 #> 
+#> $ctrough$by_route
+#> list()
+#> 
 #> 
 #> $cstart
 #> $cstart$FUN
@@ -3396,6 +3457,9 @@ get.interval.cols()
 #> $cstart$selection
 #> list()
 #> 
+#> $cstart$by_route
+#> list()
+#> 
 #> 
 #> $ptr
 #> $ptr$FUN
@@ -3444,6 +3508,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $ptr$selection
+#> list()
+#> 
+#> $ptr$by_route
 #> list()
 #> 
 #> 
@@ -3497,6 +3564,9 @@ get.interval.cols()
 #> $tlag$selection$route
 #> [1] "extravascular"
 #> 
+#> 
+#> $tlag$by_route
+#> list()
 #> 
 #> 
 #> $deg.fluc
@@ -3552,6 +3622,9 @@ get.interval.cols()
 #> [1] "multiple"     "steady_state"
 #> 
 #> 
+#> $deg.fluc$by_route
+#> list()
+#> 
 #> 
 #> $swing
 #> $swing$FUN
@@ -3603,6 +3676,9 @@ get.interval.cols()
 #> $swing$selection$dosing
 #> [1] "multiple"     "steady_state"
 #> 
+#> 
+#> $swing$by_route
+#> list()
 #> 
 #> 
 #> $ceoi
@@ -3656,6 +3732,9 @@ get.interval.cols()
 #> [1] "iv_infusion"
 #> 
 #> 
+#> $ceoi$by_route
+#> list()
+#> 
 #> 
 #> $aucabove.predose.all
 #> $aucabove.predose.all$FUN
@@ -3706,6 +3785,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aucabove.predose.all$selection
+#> list()
+#> 
+#> $aucabove.predose.all$by_route
 #> list()
 #> 
 #> 
@@ -3760,6 +3842,9 @@ get.interval.cols()
 #> $aucabove.trough.all$selection
 #> list()
 #> 
+#> $aucabove.trough.all$by_route
+#> list()
+#> 
 #> 
 #> $count.conc
 #> $count.conc$FUN
@@ -3808,6 +3893,9 @@ get.interval.cols()
 #> [1] "common"
 #> 
 #> $count.conc$selection
+#> list()
+#> 
+#> $count.conc$by_route
 #> list()
 #> 
 #> $count.conc$historical_names
@@ -3863,6 +3951,9 @@ get.interval.cols()
 #> $count.conc.measured$selection
 #> list()
 #> 
+#> $count.conc.measured$by_route
+#> list()
+#> 
 #> $count.conc.measured$historical_names
 #> [1] "count_conc_measured"
 #> 
@@ -3916,6 +4007,9 @@ get.interval.cols()
 #> $totdose$selection
 #> list()
 #> 
+#> $totdose$by_route
+#> list()
+#> 
 #> 
 #> $volpk
 #> $volpk$FUN
@@ -3966,6 +4060,9 @@ get.interval.cols()
 #> $volpk$selection
 #> list()
 #> 
+#> $volpk$by_route
+#> list()
+#> 
 #> 
 #> $ae
 #> $ae$FUN
@@ -4014,6 +4111,9 @@ get.interval.cols()
 #> [1] "common"
 #> 
 #> $ae$selection
+#> list()
+#> 
+#> $ae$by_route
 #> list()
 #> 
 #> 
@@ -4074,6 +4174,9 @@ get.interval.cols()
 #> [1] TRUE
 #> 
 #> 
+#> $clr.last$by_route
+#> list()
+#> 
 #> 
 #> $clr.int.inf.pred
 #> $clr.int.inf.pred$FUN
@@ -4131,6 +4234,9 @@ get.interval.cols()
 #> $clr.int.inf.pred$selection$secondary
 #> [1] TRUE
 #> 
+#> 
+#> $clr.int.inf.pred$by_route
+#> list()
 #> 
 #> 
 #> $clr.int.inf.obs
@@ -4190,6 +4296,9 @@ get.interval.cols()
 #> [1] TRUE
 #> 
 #> 
+#> $clr.int.inf.obs$by_route
+#> list()
+#> 
 #> 
 #> $clr.int.all
 #> $clr.int.all$FUN
@@ -4247,6 +4356,9 @@ get.interval.cols()
 #> $clr.int.all$selection$secondary
 #> [1] TRUE
 #> 
+#> 
+#> $clr.int.all$by_route
+#> list()
 #> 
 #> 
 #> $clr.int.last
@@ -4306,6 +4418,9 @@ get.interval.cols()
 #> [1] TRUE
 #> 
 #> 
+#> $clr.int.last$by_route
+#> list()
+#> 
 #> 
 #> $clr.all
 #> $clr.all$FUN
@@ -4364,6 +4479,9 @@ get.interval.cols()
 #> [1] TRUE
 #> 
 #> 
+#> $clr.all$by_route
+#> list()
+#> 
 #> 
 #> $clr.inf.obs
 #> $clr.inf.obs$FUN
@@ -4421,6 +4539,9 @@ get.interval.cols()
 #> $clr.inf.obs$selection$secondary
 #> [1] TRUE
 #> 
+#> 
+#> $clr.inf.obs$by_route
+#> list()
 #> 
 #> $clr.inf.obs$historical_names
 #> [1] "clr.obs"
@@ -4483,6 +4604,9 @@ get.interval.cols()
 #> [1] TRUE
 #> 
 #> 
+#> $clr.inf.pred$by_route
+#> list()
+#> 
 #> $clr.inf.pred$historical_names
 #> [1] "clr.pred"
 #> 
@@ -4538,6 +4662,9 @@ get.interval.cols()
 #> $fe$selection
 #> list()
 #> 
+#> $fe$by_route
+#> list()
+#> 
 #> 
 #> $ertlst
 #> $ertlst$FUN
@@ -4586,6 +4713,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $ertlst$selection
+#> list()
+#> 
+#> $ertlst$by_route
 #> list()
 #> 
 #> 
@@ -4638,6 +4768,9 @@ get.interval.cols()
 #> $ermax$selection
 #> list()
 #> 
+#> $ermax$by_route
+#> list()
+#> 
 #> 
 #> $ertmax
 #> $ertmax$FUN
@@ -4686,6 +4819,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $ertmax$selection
+#> list()
+#> 
+#> $ertmax$by_route
 #> list()
 #> 
 #> 
@@ -4738,6 +4874,9 @@ get.interval.cols()
 #> $erint$selection
 #> list()
 #> 
+#> $erint$by_route
+#> list()
+#> 
 #> 
 #> $erlst
 #> $erlst$FUN
@@ -4786,6 +4925,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $erlst$selection
+#> list()
+#> 
+#> $erlst$by_route
 #> list()
 #> 
 #> 
@@ -4849,6 +4991,9 @@ get.interval.cols()
 #> [1] "parameter_ratio"
 #> 
 #> 
+#> $ratio.cmax$by_route
+#> list()
+#> 
 #> 
 #> $ratio.auclast
 #> $ratio.auclast$FUN
@@ -4909,6 +5054,9 @@ get.interval.cols()
 #> $ratio.auclast$selection$concept
 #> [1] "parameter_ratio"
 #> 
+#> 
+#> $ratio.auclast$by_route
+#> list()
 #> 
 #> 
 #> $ratio.aucint.last
@@ -4971,6 +5119,9 @@ get.interval.cols()
 #> [1] "parameter_ratio"
 #> 
 #> 
+#> $ratio.aucint.last$by_route
+#> list()
+#> 
 #> 
 #> $ratio.aucint.all
 #> $ratio.aucint.all$FUN
@@ -5032,6 +5183,9 @@ get.interval.cols()
 #> [1] "parameter_ratio"
 #> 
 #> 
+#> $ratio.aucint.all$by_route
+#> list()
+#> 
 #> 
 #> $sparse_auclast
 #> $sparse_auclast$FUN
@@ -5080,6 +5234,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $sparse_auclast$selection
+#> list()
+#> 
+#> $sparse_auclast$by_route
 #> list()
 #> 
 #> 
@@ -5132,6 +5289,9 @@ get.interval.cols()
 #> $sparse_auc_se$selection
 #> list()
 #> 
+#> $sparse_auc_se$by_route
+#> list()
+#> 
 #> 
 #> $sparse_auc_df
 #> $sparse_auc_df$FUN
@@ -5180,6 +5340,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $sparse_auc_df$selection
+#> list()
+#> 
+#> $sparse_auc_df$by_route
 #> list()
 #> 
 #> 
@@ -5232,6 +5395,9 @@ get.interval.cols()
 #> $sparse_aumclast$selection
 #> list()
 #> 
+#> $sparse_aumclast$by_route
+#> list()
+#> 
 #> 
 #> $sparse_aumc_se
 #> $sparse_aumc_se$FUN
@@ -5280,6 +5446,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $sparse_aumc_se$selection
+#> list()
+#> 
+#> $sparse_aumc_se$by_route
 #> list()
 #> 
 #> 
@@ -5332,6 +5501,9 @@ get.interval.cols()
 #> $sparse_aumc_df$selection
 #> list()
 #> 
+#> $sparse_aumc_df$by_route
+#> list()
+#> 
 #> 
 #> $time.above
 #> $time.above$FUN
@@ -5380,6 +5552,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $time.above$selection
+#> list()
+#> 
+#> $time.above$by_route
 #> list()
 #> 
 #> $time.above$historical_names
@@ -5446,6 +5621,9 @@ get.interval.cols()
 #> $aucivlast$selection
 #> list()
 #> 
+#> $aucivlast$by_route
+#> list()
+#> 
 #> 
 #> $aucivlast_se
 #> $aucivlast_se$FUN
@@ -5496,6 +5674,9 @@ get.interval.cols()
 #> $aucivlast_se$selection
 #> list()
 #> 
+#> $aucivlast_se$by_route
+#> list()
+#> 
 #> 
 #> $aucivlast_df
 #> $aucivlast_df$FUN
@@ -5544,6 +5725,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aucivlast_df$selection
+#> list()
+#> 
+#> $aucivlast_df$by_route
 #> list()
 #> 
 #> 
@@ -5607,6 +5791,9 @@ get.interval.cols()
 #> $aucivall$selection
 #> list()
 #> 
+#> $aucivall$by_route
+#> list()
+#> 
 #> 
 #> $aucivall_se
 #> $aucivall_se$FUN
@@ -5657,6 +5844,9 @@ get.interval.cols()
 #> $aucivall_se$selection
 #> list()
 #> 
+#> $aucivall_se$by_route
+#> list()
+#> 
 #> 
 #> $aucivall_df
 #> $aucivall_df$FUN
@@ -5705,6 +5895,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aucivall_df$selection
+#> list()
+#> 
+#> $aucivall_df$by_route
 #> list()
 #> 
 #> 
@@ -5760,6 +5953,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aucivpbext.last$selection
+#> list()
+#> 
+#> $aucivpbext.last$by_route
 #> list()
 #> 
 #> $aucivpbext.last$historical_names
@@ -5820,6 +6016,9 @@ get.interval.cols()
 #> $aucivpbext.all$selection
 #> list()
 #> 
+#> $aucivpbext.all$by_route
+#> list()
+#> 
 #> $aucivpbext.all$historical_names
 #> [1] "aucivpbextall"
 #> 
@@ -5867,10 +6066,10 @@ get.interval.cols()
 #> [1] "interval"
 #> 
 #> $aumcivlast$pptestcd_cdisc
-#> [1] "AUMCIVL"
+#> [1] "AUMCLST"
 #> 
 #> $aumcivlast$pptest_cdisc
-#> [1] "AUMClast (IV dosing)"
+#> [1] "AUMC to Last Nonzero Conc"
 #> 
 #> $aumcivlast$formula
 #> NULL
@@ -5882,6 +6081,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aumcivlast$selection
+#> list()
+#> 
+#> $aumcivlast$by_route
 #> list()
 #> 
 #> 
@@ -5934,6 +6136,9 @@ get.interval.cols()
 #> $aumcivlast_se$selection
 #> list()
 #> 
+#> $aumcivlast_se$by_route
+#> list()
+#> 
 #> 
 #> $aumcivlast_df
 #> $aumcivlast_df$FUN
@@ -5982,6 +6187,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aumcivlast_df$selection
+#> list()
+#> 
+#> $aumcivlast_df$by_route
 #> list()
 #> 
 #> 
@@ -6045,6 +6253,9 @@ get.interval.cols()
 #> $aumcivall$selection
 #> list()
 #> 
+#> $aumcivall$by_route
+#> list()
+#> 
 #> 
 #> $aumcivall_se
 #> $aumcivall_se$FUN
@@ -6095,6 +6306,9 @@ get.interval.cols()
 #> $aumcivall_se$selection
 #> list()
 #> 
+#> $aumcivall_se$by_route
+#> list()
+#> 
 #> 
 #> $aumcivall_df
 #> $aumcivall_df$FUN
@@ -6143,6 +6357,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aumcivall_df$selection
+#> list()
+#> 
+#> $aumcivall_df$by_route
 #> list()
 #> 
 #> 
@@ -6200,6 +6417,9 @@ get.interval.cols()
 #> [1] FALSE
 #> 
 #> 
+#> $half.life$by_route
+#> list()
+#> 
 #> 
 #> $r.squared
 #> $r.squared$FUN
@@ -6248,6 +6468,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $r.squared$selection
+#> list()
+#> 
+#> $r.squared$by_route
 #> list()
 #> 
 #> 
@@ -6300,6 +6523,9 @@ get.interval.cols()
 #> $adj.r.squared$selection
 #> list()
 #> 
+#> $adj.r.squared$by_route
+#> list()
+#> 
 #> 
 #> $lambda.z.corrxy
 #> $lambda.z.corrxy$FUN
@@ -6348,6 +6574,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $lambda.z.corrxy$selection
+#> list()
+#> 
+#> $lambda.z.corrxy$by_route
 #> list()
 #> 
 #> 
@@ -6400,6 +6629,9 @@ get.interval.cols()
 #> $lambda.z$selection
 #> list()
 #> 
+#> $lambda.z$by_route
+#> list()
+#> 
 #> 
 #> $lambda.z.time.first
 #> $lambda.z.time.first$FUN
@@ -6448,6 +6680,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $lambda.z.time.first$selection
+#> list()
+#> 
+#> $lambda.z.time.first$by_route
 #> list()
 #> 
 #> 
@@ -6500,6 +6735,9 @@ get.interval.cols()
 #> $lambda.z.time.last$selection
 #> list()
 #> 
+#> $lambda.z.time.last$by_route
+#> list()
+#> 
 #> 
 #> $lambda.z.n.points
 #> $lambda.z.n.points$FUN
@@ -6548,6 +6786,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $lambda.z.n.points$selection
+#> list()
+#> 
+#> $lambda.z.n.points$by_route
 #> list()
 #> 
 #> 
@@ -6602,6 +6843,9 @@ get.interval.cols()
 #> [1] "last_conc"
 #> 
 #> 
+#> $clast.pred$by_route
+#> list()
+#> 
 #> 
 #> $span.ratio
 #> $span.ratio$FUN
@@ -6652,6 +6896,9 @@ get.interval.cols()
 #> $span.ratio$selection
 #> list()
 #> 
+#> $span.ratio$by_route
+#> list()
+#> 
 #> 
 #> $tobit.residual
 #> $tobit.residual$FUN
@@ -6700,6 +6947,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $tobit.residual$selection
+#> list()
+#> 
+#> $tobit.residual$by_route
 #> list()
 #> 
 #> $tobit.residual$historical_names
@@ -6755,6 +7005,9 @@ get.interval.cols()
 #> $adj.tobit.residual$selection
 #> list()
 #> 
+#> $adj.tobit.residual$by_route
+#> list()
+#> 
 #> $adj.tobit.residual$historical_names
 #> [1] "adj_tobit_residual"
 #> 
@@ -6806,6 +7059,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $lambda.z.n.points.blq$selection
+#> list()
+#> 
+#> $lambda.z.n.points.blq$by_route
 #> list()
 #> 
 #> $lambda.z.n.points.blq$historical_names
@@ -6863,6 +7119,9 @@ get.interval.cols()
 #> $thalf.eff.last$selection
 #> list()
 #> 
+#> $thalf.eff.last$by_route
+#> list()
+#> 
 #> 
 #> $thalf.eff.int.all
 #> $thalf.eff.int.all$FUN
@@ -6913,6 +7172,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $thalf.eff.int.all$selection
+#> list()
+#> 
+#> $thalf.eff.int.all$by_route
 #> list()
 #> 
 #> 
@@ -6967,6 +7229,9 @@ get.interval.cols()
 #> $thalf.eff.int.last$selection
 #> list()
 #> 
+#> $thalf.eff.int.last$by_route
+#> list()
+#> 
 #> 
 #> $thalf.eff.all
 #> $thalf.eff.all$FUN
@@ -7019,56 +7284,7 @@ get.interval.cols()
 #> $thalf.eff.all$selection
 #> list()
 #> 
-#> 
-#> $thalf.eff.iv.last
-#> $thalf.eff.iv.last$FUN
-#> [1] "pk.calc.thalf.eff"
-#> 
-#> $thalf.eff.iv.last$FUN_sparse
-#> [1] NA
-#> 
-#> $thalf.eff.iv.last$values
-#> [1] FALSE  TRUE
-#> 
-#> $thalf.eff.iv.last$unit_type
-#> [1] "time"
-#> 
-#> $thalf.eff.iv.last$pretty_name
-#> [1] "Effective half-life (for IV dosing, based on MRTlast)"
-#> 
-#> $thalf.eff.iv.last$desc
-#> [1] "Effective half-life, IV MRTlast"
-#> 
-#> $thalf.eff.iv.last$formalsmap
-#> $thalf.eff.iv.last$formalsmap$mrt
-#> [1] "mrt.iv.last"
-#> 
-#> 
-#> $thalf.eff.iv.last$formalsmap_sparse
-#> list()
-#> 
-#> $thalf.eff.iv.last$depends
-#> [1] "mrt.iv.last"
-#> 
-#> $thalf.eff.iv.last$datatype
-#> [1] "interval"
-#> 
-#> $thalf.eff.iv.last$pptestcd_cdisc
-#> [1] "EFFIVLHL"
-#> 
-#> $thalf.eff.iv.last$pptest_cdisc
-#> [1] "Effective HL (IV dosing, MRT last)"
-#> 
-#> $thalf.eff.iv.last$formula
-#> [1] "$t_{1/2,\\text{eff,iv,last}} = \\ln(2) \\cdot MRT_{\\text{iv,last}}$"
-#> 
-#> $thalf.eff.iv.last$formula_note
-#> NULL
-#> 
-#> $thalf.eff.iv.last$tier
-#> [1] "uncommon"
-#> 
-#> $thalf.eff.iv.last$selection
+#> $thalf.eff.all$by_route
 #> list()
 #> 
 #> 
@@ -7123,6 +7339,9 @@ get.interval.cols()
 #> $thalf.eff.ivint.all$selection
 #> list()
 #> 
+#> $thalf.eff.ivint.all$by_route
+#> list()
+#> 
 #> 
 #> $thalf.eff.ivint.last
 #> $thalf.eff.ivint.last$FUN
@@ -7173,6 +7392,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $thalf.eff.ivint.last$selection
+#> list()
+#> 
+#> $thalf.eff.ivint.last$by_route
 #> list()
 #> 
 #> 
@@ -7227,56 +7449,7 @@ get.interval.cols()
 #> $kel.last$selection
 #> list()
 #> 
-#> 
-#> $kel.iv.last
-#> $kel.iv.last$FUN
-#> [1] "pk.calc.kel"
-#> 
-#> $kel.iv.last$FUN_sparse
-#> [1] NA
-#> 
-#> $kel.iv.last$values
-#> [1] FALSE  TRUE
-#> 
-#> $kel.iv.last$unit_type
-#> [1] "inverse_time"
-#> 
-#> $kel.iv.last$pretty_name
-#> [1] "Kel (for IV dosing, based on AUClast)"
-#> 
-#> $kel.iv.last$desc
-#> [1] "Elim rate, IV MRTlast"
-#> 
-#> $kel.iv.last$formalsmap
-#> $kel.iv.last$formalsmap$mrt
-#> [1] "mrt.iv.last"
-#> 
-#> 
-#> $kel.iv.last$formalsmap_sparse
-#> list()
-#> 
-#> $kel.iv.last$depends
-#> [1] "mrt.iv.last"
-#> 
-#> $kel.iv.last$datatype
-#> [1] "interval"
-#> 
-#> $kel.iv.last$pptestcd_cdisc
-#> [1] "KELIVLT"
-#> 
-#> $kel.iv.last$pptest_cdisc
-#> [1] "Kel (for IV dosing, based on AUClast)"
-#> 
-#> $kel.iv.last$formula
-#> [1] "$k_{el,\\text{iv,last}} = \\frac{1}{MRT_{\\text{iv,last}}}$"
-#> 
-#> $kel.iv.last$formula_note
-#> NULL
-#> 
-#> $kel.iv.last$tier
-#> [1] "uncommon"
-#> 
-#> $kel.iv.last$selection
+#> $kel.last$by_route
 #> list()
 #> 
 #> 
@@ -7331,6 +7504,9 @@ get.interval.cols()
 #> $kel.all$selection
 #> list()
 #> 
+#> $kel.all$by_route
+#> list()
+#> 
 #> 
 #> $kel.int.all
 #> $kel.int.all$FUN
@@ -7381,6 +7557,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $kel.int.all$selection
+#> list()
+#> 
+#> $kel.int.all$by_route
 #> list()
 #> 
 #> 
@@ -7435,6 +7614,9 @@ get.interval.cols()
 #> $kel.int.last$selection
 #> list()
 #> 
+#> $kel.int.last$by_route
+#> list()
+#> 
 #> 
 #> $kel.ivint.all
 #> $kel.ivint.all$FUN
@@ -7485,6 +7667,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $kel.ivint.all$selection
+#> list()
+#> 
+#> $kel.ivint.all$by_route
 #> list()
 #> 
 #> 
@@ -7539,6 +7724,9 @@ get.interval.cols()
 #> $kel.ivint.last$selection
 #> list()
 #> 
+#> $kel.ivint.last$by_route
+#> list()
+#> 
 #> 
 #> $cl.iv.all
 #> $cl.iv.all$FUN
@@ -7589,6 +7777,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $cl.iv.all$selection
+#> list()
+#> 
+#> $cl.iv.all$by_route
 #> list()
 #> 
 #> 
@@ -7643,6 +7834,9 @@ get.interval.cols()
 #> $cl.iv.last$selection
 #> list()
 #> 
+#> $cl.iv.last$by_route
+#> list()
+#> 
 #> 
 #> $cl.sparse.last
 #> $cl.sparse.last$FUN
@@ -7693,6 +7887,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $cl.sparse.last$selection
+#> list()
+#> 
+#> $cl.sparse.last$by_route
 #> list()
 #> 
 #> 
@@ -7766,6 +7963,9 @@ get.interval.cols()
 #> [1] TRUE
 #> 
 #> 
+#> $f.last$by_route
+#> list()
+#> 
 #> 
 #> $f.all
 #> $f.all$FUN
@@ -7836,6 +8036,9 @@ get.interval.cols()
 #> $f.all$selection$secondary
 #> [1] TRUE
 #> 
+#> 
+#> $f.all$by_route
+#> list()
 #> 
 #> 
 #> $f.int.last
@@ -7908,6 +8111,9 @@ get.interval.cols()
 #> [1] TRUE
 #> 
 #> 
+#> $f.int.last$by_route
+#> list()
+#> 
 #> 
 #> $f.int.all
 #> $f.int.all$FUN
@@ -7979,6 +8185,9 @@ get.interval.cols()
 #> [1] TRUE
 #> 
 #> 
+#> $f.int.all$by_route
+#> list()
+#> 
 #> 
 #> $mrt.sparse.last
 #> $mrt.sparse.last$FUN
@@ -8033,6 +8242,79 @@ get.interval.cols()
 #> 
 #> $mrt.sparse.last$selection
 #> list()
+#> 
+#> $mrt.sparse.last$by_route
+#> list()
+#> 
+#> 
+#> $mrt.iv.last
+#> $mrt.iv.last$FUN
+#> [1] "pk.calc.mrt.iv"
+#> 
+#> $mrt.iv.last$FUN_sparse
+#> [1] NA
+#> 
+#> $mrt.iv.last$values
+#> [1] FALSE  TRUE
+#> 
+#> $mrt.iv.last$unit_type
+#> [1] "time"
+#> 
+#> $mrt.iv.last$pretty_name
+#> [1] "MRT (for IV dosing, based on AUClast)"
+#> 
+#> $mrt.iv.last$desc
+#> [1] "IV MRT, AUClast/AUMClast"
+#> 
+#> $mrt.iv.last$formalsmap
+#> $mrt.iv.last$formalsmap$auc
+#> [1] "auclast"
+#> 
+#> $mrt.iv.last$formalsmap$aumc
+#> [1] "aumclast"
+#> 
+#> 
+#> $mrt.iv.last$formalsmap_sparse
+#> list()
+#> 
+#> $mrt.iv.last$depends
+#> [1] "auclast"  "aumclast"
+#> 
+#> $mrt.iv.last$datatype
+#> [1] "interval"
+#> 
+#> $mrt.iv.last$pptestcd_cdisc
+#> [1] "MRTIBLST"
+#> 
+#> $mrt.iv.last$pptest_cdisc
+#> [1] "MRT Intravasc to Last Nonzero Conc"
+#> 
+#> $mrt.iv.last$formula
+#> [1] "$MRT_{\\text{iv,last}} = \\frac{AUMC_{\\text{last}}}{AUC_{\\text{last}}} - \\text{MIT}$"
+#> 
+#> $mrt.iv.last$formula_note
+#> NULL
+#> 
+#> $mrt.iv.last$tier
+#> [1] "uncommon"
+#> 
+#> $mrt.iv.last$selection
+#> list()
+#> 
+#> $mrt.iv.last$by_route
+#> $mrt.iv.last$by_route$iv_bolus
+#> $mrt.iv.last$by_route$iv_bolus$formalsmap
+#> $mrt.iv.last$by_route$iv_bolus$formalsmap$auc
+#> [1] "aucivlast"
+#> 
+#> $mrt.iv.last$by_route$iv_bolus$formalsmap$aumc
+#> [1] "aumcivlast"
+#> 
+#> 
+#> $mrt.iv.last$by_route$iv_bolus$depends
+#> [1] "aucivlast"  "aumcivlast"
+#> 
+#> 
 #> 
 #> 
 #> $mrt.iv.all
@@ -8089,6 +8371,9 @@ get.interval.cols()
 #> $mrt.iv.all$selection
 #> list()
 #> 
+#> $mrt.iv.all$by_route
+#> list()
+#> 
 #> 
 #> $vz.all
 #> $vz.all$FUN
@@ -8139,6 +8424,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $vz.all$selection
+#> list()
+#> 
+#> $vz.all$by_route
 #> list()
 #> 
 #> 
@@ -8193,6 +8481,9 @@ get.interval.cols()
 #> $vz.int.all$selection
 #> list()
 #> 
+#> $vz.int.all$by_route
+#> list()
+#> 
 #> 
 #> $vz.int.last
 #> $vz.int.last$FUN
@@ -8243,6 +8534,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $vz.int.last$selection
+#> list()
+#> 
+#> $vz.int.last$by_route
 #> list()
 #> 
 #> 
@@ -8297,6 +8591,9 @@ get.interval.cols()
 #> $vz.iv.all$selection
 #> list()
 #> 
+#> $vz.iv.all$by_route
+#> list()
+#> 
 #> 
 #> $vz.iv.last
 #> $vz.iv.last$FUN
@@ -8347,6 +8644,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $vz.iv.last$selection
+#> list()
+#> 
+#> $vz.iv.last$by_route
 #> list()
 #> 
 #> 
@@ -8401,6 +8701,9 @@ get.interval.cols()
 #> $vz.ivint.all$selection
 #> list()
 #> 
+#> $vz.ivint.all$by_route
+#> list()
+#> 
 #> 
 #> $vz.ivint.last
 #> $vz.ivint.last$FUN
@@ -8451,6 +8754,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $vz.ivint.last$selection
+#> list()
+#> 
+#> $vz.ivint.last$by_route
 #> list()
 #> 
 #> 
@@ -8505,6 +8811,9 @@ get.interval.cols()
 #> $vz.last$selection
 #> list()
 #> 
+#> $vz.last$by_route
+#> list()
+#> 
 #> 
 #> $vz.sparse.last
 #> $vz.sparse.last$FUN
@@ -8556,6 +8865,79 @@ get.interval.cols()
 #> 
 #> $vz.sparse.last$selection
 #> list()
+#> 
+#> $vz.sparse.last$by_route
+#> list()
+#> 
+#> 
+#> $vss.iv.last
+#> $vss.iv.last$FUN
+#> [1] "pk.calc.vss"
+#> 
+#> $vss.iv.last$FUN_sparse
+#> [1] NA
+#> 
+#> $vss.iv.last$values
+#> [1] FALSE  TRUE
+#> 
+#> $vss.iv.last$unit_type
+#> [1] "volume"
+#> 
+#> $vss.iv.last$pretty_name
+#> [1] "Vss (for IV dosing, based on AUClast)"
+#> 
+#> $vss.iv.last$desc
+#> [1] "IV Vss, calc from AUClast"
+#> 
+#> $vss.iv.last$formalsmap
+#> $vss.iv.last$formalsmap$cl
+#> [1] "cl.last"
+#> 
+#> $vss.iv.last$formalsmap$mrt
+#> [1] "mrt.iv.last"
+#> 
+#> 
+#> $vss.iv.last$formalsmap_sparse
+#> list()
+#> 
+#> $vss.iv.last$depends
+#> [1] "cl.last"     "mrt.iv.last"
+#> 
+#> $vss.iv.last$datatype
+#> [1] "interval"
+#> 
+#> $vss.iv.last$pptestcd_cdisc
+#> [1] "VSSIVLST"
+#> 
+#> $vss.iv.last$pptest_cdisc
+#> [1] "Vss (for IV dosing, based on AUClast)"
+#> 
+#> $vss.iv.last$formula
+#> [1] "$V_{ss,\\text{iv,last}} = CL_{\\text{last}} \\cdot MRT_{\\text{iv,last}}$"
+#> 
+#> $vss.iv.last$formula_note
+#> NULL
+#> 
+#> $vss.iv.last$tier
+#> [1] "uncommon"
+#> 
+#> $vss.iv.last$selection
+#> list()
+#> 
+#> $vss.iv.last$by_route
+#> $vss.iv.last$by_route$iv_bolus
+#> $vss.iv.last$by_route$iv_bolus$formalsmap
+#> $vss.iv.last$by_route$iv_bolus$formalsmap$cl
+#> [1] "cl.iv.last"
+#> 
+#> $vss.iv.last$by_route$iv_bolus$formalsmap$mrt
+#> [1] "mrt.iv.last"
+#> 
+#> 
+#> $vss.iv.last$by_route$iv_bolus$depends
+#> [1] "cl.iv.last"  "mrt.iv.last"
+#> 
+#> 
 #> 
 #> 
 #> $vss.iv.all
@@ -8610,6 +8992,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $vss.iv.all$selection
+#> list()
+#> 
+#> $vss.iv.all$by_route
 #> list()
 #> 
 #> 
@@ -8667,6 +9052,9 @@ get.interval.cols()
 #> $vss.sparse.last$selection
 #> list()
 #> 
+#> $vss.sparse.last$by_route
+#> list()
+#> 
 #> 
 #> $cav.iv.last
 #> $cav.iv.last$FUN
@@ -8717,6 +9105,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $cav.iv.last$selection
+#> list()
+#> 
+#> $cav.iv.last$by_route
 #> list()
 #> 
 #> 
@@ -8771,6 +9162,9 @@ get.interval.cols()
 #> $cav.iv.all$selection
 #> list()
 #> 
+#> $cav.iv.all$by_route
+#> list()
+#> 
 #> 
 #> $aucinf.obs
 #> $aucinf.obs$FUN
@@ -8819,6 +9213,9 @@ get.interval.cols()
 #> [1] "common"
 #> 
 #> $aucinf.obs$selection
+#> list()
+#> 
+#> $aucinf.obs$by_route
 #> list()
 #> 
 #> 
@@ -8871,6 +9268,9 @@ get.interval.cols()
 #> $aucinf.obs_se$selection
 #> list()
 #> 
+#> $aucinf.obs_se$by_route
+#> list()
+#> 
 #> 
 #> $aucinf.obs_df
 #> $aucinf.obs_df$FUN
@@ -8919,6 +9319,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aucinf.obs_df$selection
+#> list()
+#> 
+#> $aucinf.obs_df$by_route
 #> list()
 #> 
 #> 
@@ -8971,6 +9374,9 @@ get.interval.cols()
 #> $aucinf.pred$selection
 #> list()
 #> 
+#> $aucinf.pred$by_route
+#> list()
+#> 
 #> 
 #> $aumcinf.obs
 #> $aumcinf.obs$FUN
@@ -9019,6 +9425,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aumcinf.obs$selection
+#> list()
+#> 
+#> $aumcinf.obs$by_route
 #> list()
 #> 
 #> 
@@ -9071,6 +9480,9 @@ get.interval.cols()
 #> $aumcinf.obs_se$selection
 #> list()
 #> 
+#> $aumcinf.obs_se$by_route
+#> list()
+#> 
 #> 
 #> $aumcinf.obs_df
 #> $aumcinf.obs_df$FUN
@@ -9121,6 +9533,9 @@ get.interval.cols()
 #> $aumcinf.obs_df$selection
 #> list()
 #> 
+#> $aumcinf.obs_df$by_route
+#> list()
+#> 
 #> 
 #> $aumcinf.pred
 #> $aumcinf.pred$FUN
@@ -9169,6 +9584,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aumcinf.pred$selection
+#> list()
+#> 
+#> $aumcinf.pred$by_route
 #> list()
 #> 
 #> 
@@ -9233,6 +9651,9 @@ get.interval.cols()
 #> [1] "common"
 #> 
 #> $aucint.inf.obs$selection
+#> list()
+#> 
+#> $aucint.inf.obs$by_route
 #> list()
 #> 
 #> $aucint.inf.obs$historical_names
@@ -9302,6 +9723,9 @@ get.interval.cols()
 #> $aucint.inf.pred$selection
 #> list()
 #> 
+#> $aucint.inf.pred$by_route
+#> list()
+#> 
 #> $aucint.inf.pred$historical_names
 #> [1] "aucint.inf.pred.dose"
 #> 
@@ -9369,6 +9793,9 @@ get.interval.cols()
 #> $aumcint.inf.obs$selection
 #> list()
 #> 
+#> $aumcint.inf.obs$by_route
+#> list()
+#> 
 #> $aumcint.inf.obs$historical_names
 #> [1] "aumcint.inf.obs.dose"
 #> 
@@ -9434,6 +9861,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aumcint.inf.pred$selection
+#> list()
+#> 
+#> $aumcint.inf.pred$by_route
 #> list()
 #> 
 #> $aumcint.inf.pred$historical_names
@@ -9523,6 +9953,9 @@ get.interval.cols()
 #> [1] "iv_bolus"
 #> 
 #> 
+#> $aucivint.inf.obs$by_route
+#> list()
+#> 
 #> 
 #> $aucivint.inf.pred
 #> $aucivint.inf.pred$FUN
@@ -9607,6 +10040,9 @@ get.interval.cols()
 #> [1] "iv_bolus"
 #> 
 #> 
+#> $aucivint.inf.pred$by_route
+#> list()
+#> 
 #> 
 #> $aucivinf.obs
 #> $aucivinf.obs$FUN
@@ -9665,6 +10101,9 @@ get.interval.cols()
 #> $aucivinf.obs$selection
 #> list()
 #> 
+#> $aucivinf.obs$by_route
+#> list()
+#> 
 #> 
 #> $aucivinf.obs_se
 #> $aucivinf.obs_se$FUN
@@ -9715,6 +10154,9 @@ get.interval.cols()
 #> $aucivinf.obs_se$selection
 #> list()
 #> 
+#> $aucivinf.obs_se$by_route
+#> list()
+#> 
 #> 
 #> $aucivinf.obs_df
 #> $aucivinf.obs_df$FUN
@@ -9763,6 +10205,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aucivinf.obs_df$selection
+#> list()
+#> 
+#> $aucivinf.obs_df$by_route
 #> list()
 #> 
 #> 
@@ -9823,6 +10268,9 @@ get.interval.cols()
 #> $aucivinf.pred$selection
 #> list()
 #> 
+#> $aucivinf.pred$by_route
+#> list()
+#> 
 #> 
 #> $aucivpbext.inf.obs
 #> $aucivpbext.inf.obs$FUN
@@ -9876,6 +10324,9 @@ get.interval.cols()
 #> [1] "common"
 #> 
 #> $aucivpbext.inf.obs$selection
+#> list()
+#> 
+#> $aucivpbext.inf.obs$by_route
 #> list()
 #> 
 #> $aucivpbext.inf.obs$historical_names
@@ -9934,6 +10385,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aucivpbext.inf.pred$selection
+#> list()
+#> 
+#> $aucivpbext.inf.pred$by_route
 #> list()
 #> 
 #> $aucivpbext.inf.pred$historical_names
@@ -10023,6 +10477,9 @@ get.interval.cols()
 #> [1] "iv_bolus"
 #> 
 #> 
+#> $aumcivint.inf.pred$by_route
+#> list()
+#> 
 #> 
 #> $aumcivint.inf.obs
 #> $aumcivint.inf.obs$FUN
@@ -10107,6 +10564,9 @@ get.interval.cols()
 #> [1] "iv_bolus"
 #> 
 #> 
+#> $aumcivint.inf.obs$by_route
+#> list()
+#> 
 #> 
 #> $aumcivinf.obs
 #> $aumcivinf.obs$FUN
@@ -10148,10 +10608,10 @@ get.interval.cols()
 #> [1] "interval"
 #> 
 #> $aumcivinf.obs$pptestcd_cdisc
-#> [1] "AUMCIVIS"
+#> [1] "AUMCIFO"
 #> 
 #> $aumcivinf.obs$pptest_cdisc
-#> [1] "AUMCinf,obs (IV dosing)"
+#> [1] "AUMC Infinity Obs"
 #> 
 #> $aumcivinf.obs$formula
 #> NULL
@@ -10163,6 +10623,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aumcivinf.obs$selection
+#> list()
+#> 
+#> $aumcivinf.obs$by_route
 #> list()
 #> 
 #> 
@@ -10215,6 +10678,9 @@ get.interval.cols()
 #> $aumcivinf.obs_se$selection
 #> list()
 #> 
+#> $aumcivinf.obs_se$by_route
+#> list()
+#> 
 #> 
 #> $aumcivinf.obs_df
 #> $aumcivinf.obs_df$FUN
@@ -10265,6 +10731,9 @@ get.interval.cols()
 #> $aumcivinf.obs_df$selection
 #> list()
 #> 
+#> $aumcivinf.obs_df$by_route
+#> list()
+#> 
 #> 
 #> $aumcivinf.pred
 #> $aumcivinf.pred$FUN
@@ -10306,10 +10775,10 @@ get.interval.cols()
 #> [1] "interval"
 #> 
 #> $aumcivinf.pred$pptestcd_cdisc
-#> [1] "AUMCIVIP"
+#> [1] "AUMCIFP"
 #> 
 #> $aumcivinf.pred$pptest_cdisc
-#> [1] "AUMCinf,pred (IV dosing)"
+#> [1] "AUMC Infinity Pred"
 #> 
 #> $aumcivinf.pred$formula
 #> NULL
@@ -10321,6 +10790,64 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aumcivinf.pred$selection
+#> list()
+#> 
+#> $aumcivinf.pred$by_route
+#> list()
+#> 
+#> 
+#> $thalf.eff.iv.last
+#> $thalf.eff.iv.last$FUN
+#> [1] "pk.calc.thalf.eff"
+#> 
+#> $thalf.eff.iv.last$FUN_sparse
+#> [1] NA
+#> 
+#> $thalf.eff.iv.last$values
+#> [1] FALSE  TRUE
+#> 
+#> $thalf.eff.iv.last$unit_type
+#> [1] "time"
+#> 
+#> $thalf.eff.iv.last$pretty_name
+#> [1] "Effective half-life (for IV dosing, based on MRTlast)"
+#> 
+#> $thalf.eff.iv.last$desc
+#> [1] "Effective half-life, IV MRTlast"
+#> 
+#> $thalf.eff.iv.last$formalsmap
+#> $thalf.eff.iv.last$formalsmap$mrt
+#> [1] "mrt.iv.last"
+#> 
+#> 
+#> $thalf.eff.iv.last$formalsmap_sparse
+#> list()
+#> 
+#> $thalf.eff.iv.last$depends
+#> [1] "mrt.iv.last"
+#> 
+#> $thalf.eff.iv.last$datatype
+#> [1] "interval"
+#> 
+#> $thalf.eff.iv.last$pptestcd_cdisc
+#> [1] "EFFIVLHL"
+#> 
+#> $thalf.eff.iv.last$pptest_cdisc
+#> [1] "Effective HL (IV dosing, MRT last)"
+#> 
+#> $thalf.eff.iv.last$formula
+#> [1] "$t_{1/2,\\text{eff,iv,last}} = \\ln(2) \\cdot MRT_{\\text{iv,last}}$"
+#> 
+#> $thalf.eff.iv.last$formula_note
+#> NULL
+#> 
+#> $thalf.eff.iv.last$tier
+#> [1] "uncommon"
+#> 
+#> $thalf.eff.iv.last$selection
+#> list()
+#> 
+#> $thalf.eff.iv.last$by_route
 #> list()
 #> 
 #> 
@@ -10375,6 +10902,9 @@ get.interval.cols()
 #> $thalf.eff.iv.all$selection
 #> list()
 #> 
+#> $thalf.eff.iv.all$by_route
+#> list()
+#> 
 #> 
 #> $aucpext.inf.obs
 #> $aucpext.inf.obs$FUN
@@ -10425,6 +10955,9 @@ get.interval.cols()
 #> [1] "common"
 #> 
 #> $aucpext.inf.obs$selection
+#> list()
+#> 
+#> $aucpext.inf.obs$by_route
 #> list()
 #> 
 #> $aucpext.inf.obs$historical_names
@@ -10480,6 +11013,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aucpext.inf.pred$selection
+#> list()
+#> 
+#> $aucpext.inf.pred$by_route
 #> list()
 #> 
 #> $aucpext.inf.pred$historical_names
@@ -10540,6 +11076,9 @@ get.interval.cols()
 #> $aucivpext.inf.obs$selection
 #> list()
 #> 
+#> $aucivpext.inf.obs$by_route
+#> list()
+#> 
 #> 
 #> $aucivpext.inf.pred
 #> $aucivpext.inf.pred$FUN
@@ -10595,6 +11134,64 @@ get.interval.cols()
 #> $aucivpext.inf.pred$selection
 #> list()
 #> 
+#> $aucivpext.inf.pred$by_route
+#> list()
+#> 
+#> 
+#> $kel.iv.last
+#> $kel.iv.last$FUN
+#> [1] "pk.calc.kel"
+#> 
+#> $kel.iv.last$FUN_sparse
+#> [1] NA
+#> 
+#> $kel.iv.last$values
+#> [1] FALSE  TRUE
+#> 
+#> $kel.iv.last$unit_type
+#> [1] "inverse_time"
+#> 
+#> $kel.iv.last$pretty_name
+#> [1] "Kel (for IV dosing, based on AUClast)"
+#> 
+#> $kel.iv.last$desc
+#> [1] "Elim rate, IV MRTlast"
+#> 
+#> $kel.iv.last$formalsmap
+#> $kel.iv.last$formalsmap$mrt
+#> [1] "mrt.iv.last"
+#> 
+#> 
+#> $kel.iv.last$formalsmap_sparse
+#> list()
+#> 
+#> $kel.iv.last$depends
+#> [1] "mrt.iv.last"
+#> 
+#> $kel.iv.last$datatype
+#> [1] "interval"
+#> 
+#> $kel.iv.last$pptestcd_cdisc
+#> [1] "KELIVLT"
+#> 
+#> $kel.iv.last$pptest_cdisc
+#> [1] "Kel (for IV dosing, based on AUClast)"
+#> 
+#> $kel.iv.last$formula
+#> [1] "$k_{el,\\text{iv,last}} = \\frac{1}{MRT_{\\text{iv,last}}}$"
+#> 
+#> $kel.iv.last$formula_note
+#> NULL
+#> 
+#> $kel.iv.last$tier
+#> [1] "uncommon"
+#> 
+#> $kel.iv.last$selection
+#> list()
+#> 
+#> $kel.iv.last$by_route
+#> list()
+#> 
 #> 
 #> $kel.iv.all
 #> $kel.iv.all$FUN
@@ -10647,6 +11244,9 @@ get.interval.cols()
 #> $kel.iv.all$selection
 #> list()
 #> 
+#> $kel.iv.all$by_route
+#> list()
+#> 
 #> 
 #> $kel.sparse.last
 #> $kel.sparse.last$FUN
@@ -10697,6 +11297,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $kel.sparse.last$selection
+#> list()
+#> 
+#> $kel.sparse.last$by_route
 #> list()
 #> 
 #> 
@@ -10763,6 +11366,9 @@ get.interval.cols()
 #> [1] "common"
 #> 
 #> $cl.inf.obs$selection
+#> list()
+#> 
+#> $cl.inf.obs$by_route
 #> list()
 #> 
 #> $cl.inf.obs$historical_names
@@ -10834,6 +11440,9 @@ get.interval.cols()
 #> $cl.inf.pred$selection
 #> list()
 #> 
+#> $cl.inf.pred$by_route
+#> list()
+#> 
 #> $cl.inf.pred$historical_names
 #> [1] "cl.pred"
 #> 
@@ -10891,6 +11500,9 @@ get.interval.cols()
 #> [1] "steady_state"
 #> 
 #> 
+#> $cl.int.inf.obs$by_route
+#> list()
+#> 
 #> 
 #> $cl.int.inf.pred
 #> $cl.int.inf.pred$FUN
@@ -10945,6 +11557,9 @@ get.interval.cols()
 #> [1] "steady_state"
 #> 
 #> 
+#> $cl.int.inf.pred$by_route
+#> list()
+#> 
 #> 
 #> $cl.iv.inf.obs
 #> $cl.iv.inf.obs$FUN
@@ -10995,6 +11610,9 @@ get.interval.cols()
 #> [1] "common"
 #> 
 #> $cl.iv.inf.obs$selection
+#> list()
+#> 
+#> $cl.iv.inf.obs$by_route
 #> list()
 #> 
 #> $cl.iv.inf.obs$historical_names
@@ -11050,6 +11668,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $cl.iv.inf.pred$selection
+#> list()
+#> 
+#> $cl.iv.inf.pred$by_route
 #> list()
 #> 
 #> $cl.iv.inf.pred$historical_names
@@ -11109,6 +11730,9 @@ get.interval.cols()
 #> [1] "steady_state"
 #> 
 #> 
+#> $cl.ivint.inf.pred$by_route
+#> list()
+#> 
 #> 
 #> $cl.ivint.inf.obs
 #> $cl.ivint.inf.obs$FUN
@@ -11162,6 +11786,9 @@ get.interval.cols()
 #> $cl.ivint.inf.obs$selection$dosing
 #> [1] "steady_state"
 #> 
+#> 
+#> $cl.ivint.inf.obs$by_route
+#> list()
 #> 
 #> 
 #> $f.inf.obs
@@ -11233,6 +11860,9 @@ get.interval.cols()
 #> $f.inf.obs$selection$secondary
 #> [1] TRUE
 #> 
+#> 
+#> $f.inf.obs$by_route
+#> list()
 #> 
 #> $f.inf.obs$historical_names
 #> [1] "f.obs"
@@ -11308,6 +11938,9 @@ get.interval.cols()
 #> [1] TRUE
 #> 
 #> 
+#> $f.inf.pred$by_route
+#> list()
+#> 
 #> $f.inf.pred$historical_names
 #> [1] "f.pred"
 #> 
@@ -11381,6 +12014,9 @@ get.interval.cols()
 #> $f.int.inf.obs$selection$secondary
 #> [1] TRUE
 #> 
+#> 
+#> $f.int.inf.obs$by_route
+#> list()
 #> 
 #> $f.int.inf.obs$historical_names
 #> [1] "f.int.obs"
@@ -11456,6 +12092,9 @@ get.interval.cols()
 #> [1] TRUE
 #> 
 #> 
+#> $f.int.inf.pred$by_route
+#> list()
+#> 
 #> $f.int.inf.pred$historical_names
 #> [1] "f.int.pred"
 #> 
@@ -11526,6 +12165,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $mrt.inf.obs$selection
+#> list()
+#> 
+#> $mrt.inf.obs$by_route
 #> list()
 #> 
 #> $mrt.inf.obs$historical_names
@@ -11600,6 +12242,9 @@ get.interval.cols()
 #> $mrt.inf.pred$selection
 #> list()
 #> 
+#> $mrt.inf.pred$by_route
+#> list()
+#> 
 #> $mrt.inf.pred$historical_names
 #> [1] "mrt.pred"
 #> 
@@ -11658,6 +12303,9 @@ get.interval.cols()
 #> $mrt.int.inf.obs$selection
 #> list()
 #> 
+#> $mrt.int.inf.obs$by_route
+#> list()
+#> 
 #> 
 #> $mrt.int.inf.pred
 #> $mrt.int.inf.pred$FUN
@@ -11711,6 +12359,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $mrt.int.inf.pred$selection
+#> list()
+#> 
+#> $mrt.int.inf.pred$by_route
 #> list()
 #> 
 #> 
@@ -11767,6 +12418,21 @@ get.interval.cols()
 #> 
 #> $mrt.iv.inf.obs$selection
 #> list()
+#> 
+#> $mrt.iv.inf.obs$by_route
+#> $mrt.iv.inf.obs$by_route$iv_bolus
+#> $mrt.iv.inf.obs$by_route$iv_bolus$formalsmap
+#> $mrt.iv.inf.obs$by_route$iv_bolus$formalsmap$auc
+#> [1] "aucivinf.obs"
+#> 
+#> $mrt.iv.inf.obs$by_route$iv_bolus$formalsmap$aumc
+#> [1] "aumcivinf.obs"
+#> 
+#> 
+#> $mrt.iv.inf.obs$by_route$iv_bolus$depends
+#> [1] "aucivinf.obs"  "aumcivinf.obs"
+#> 
+#> 
 #> 
 #> $mrt.iv.inf.obs$historical_names
 #> [1] "mrt.iv.obs"
@@ -11826,6 +12492,21 @@ get.interval.cols()
 #> $mrt.iv.inf.pred$selection
 #> list()
 #> 
+#> $mrt.iv.inf.pred$by_route
+#> $mrt.iv.inf.pred$by_route$iv_bolus
+#> $mrt.iv.inf.pred$by_route$iv_bolus$formalsmap
+#> $mrt.iv.inf.pred$by_route$iv_bolus$formalsmap$auc
+#> [1] "aucivinf.pred"
+#> 
+#> $mrt.iv.inf.pred$by_route$iv_bolus$formalsmap$aumc
+#> [1] "aumcivinf.pred"
+#> 
+#> 
+#> $mrt.iv.inf.pred$by_route$iv_bolus$depends
+#> [1] "aucivinf.pred"  "aumcivinf.pred"
+#> 
+#> 
+#> 
 #> $mrt.iv.inf.pred$historical_names
 #> [1] "mrt.iv.pred"
 #> 
@@ -11884,6 +12565,9 @@ get.interval.cols()
 #> $mrt.ivint.inf.pred$selection
 #> list()
 #> 
+#> $mrt.ivint.inf.pred$by_route
+#> list()
+#> 
 #> 
 #> $mrt.ivint.inf.obs
 #> $mrt.ivint.inf.obs$FUN
@@ -11937,6 +12621,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $mrt.ivint.inf.obs$selection
+#> list()
+#> 
+#> $mrt.ivint.inf.obs$by_route
 #> list()
 #> 
 #> 
@@ -11998,6 +12685,9 @@ get.interval.cols()
 #> $mrt.md.inf.obs$selection$dosing
 #> [1] "steady_state"
 #> 
+#> 
+#> $mrt.md.inf.obs$by_route
+#> list()
 #> 
 #> $mrt.md.inf.obs$historical_names
 #> [1] "mrt.md.obs"
@@ -12062,6 +12752,9 @@ get.interval.cols()
 #> [1] "steady_state"
 #> 
 #> 
+#> $mrt.md.inf.pred$by_route
+#> list()
+#> 
 #> $mrt.md.inf.pred$historical_names
 #> [1] "mrt.md.pred"
 #> 
@@ -12125,6 +12818,24 @@ get.interval.cols()
 #> [1] "steady_state"
 #> 
 #> 
+#> $mrt.ivmd.inf.obs$by_route
+#> $mrt.ivmd.inf.obs$by_route$iv_bolus
+#> $mrt.ivmd.inf.obs$by_route$iv_bolus$formalsmap
+#> $mrt.ivmd.inf.obs$by_route$iv_bolus$formalsmap$auctau
+#> [1] "aucivint.inf.obs"
+#> 
+#> $mrt.ivmd.inf.obs$by_route$iv_bolus$formalsmap$aumctau
+#> [1] "aumcivint.inf.obs"
+#> 
+#> $mrt.ivmd.inf.obs$by_route$iv_bolus$formalsmap$aucinf
+#> [1] "aucivinf.obs"
+#> 
+#> 
+#> $mrt.ivmd.inf.obs$by_route$iv_bolus$depends
+#> [1] "aucivint.inf.obs"  "aumcivint.inf.obs" "aucivinf.obs"     
+#> 
+#> 
+#> 
 #> $mrt.ivmd.inf.obs$historical_names
 #> [1] "mrt.ivmd.obs"
 #> 
@@ -12186,6 +12897,24 @@ get.interval.cols()
 #> $mrt.ivmd.inf.pred$selection
 #> $mrt.ivmd.inf.pred$selection$dosing
 #> [1] "steady_state"
+#> 
+#> 
+#> $mrt.ivmd.inf.pred$by_route
+#> $mrt.ivmd.inf.pred$by_route$iv_bolus
+#> $mrt.ivmd.inf.pred$by_route$iv_bolus$formalsmap
+#> $mrt.ivmd.inf.pred$by_route$iv_bolus$formalsmap$auctau
+#> [1] "aucivint.inf.pred"
+#> 
+#> $mrt.ivmd.inf.pred$by_route$iv_bolus$formalsmap$aumctau
+#> [1] "aumcivint.inf.pred"
+#> 
+#> $mrt.ivmd.inf.pred$by_route$iv_bolus$formalsmap$aucinf
+#> [1] "aucivinf.pred"
+#> 
+#> 
+#> $mrt.ivmd.inf.pred$by_route$iv_bolus$depends
+#> [1] "aucivint.inf.pred"  "aumcivint.inf.pred" "aucivinf.pred"     
+#> 
 #> 
 #> 
 #> $mrt.ivmd.inf.pred$historical_names
@@ -12257,6 +12986,9 @@ get.interval.cols()
 #> $vz.inf.obs$selection
 #> list()
 #> 
+#> $vz.inf.obs$by_route
+#> list()
+#> 
 #> $vz.inf.obs$historical_names
 #> [1] "vz.obs"
 #> 
@@ -12326,6 +13058,9 @@ get.interval.cols()
 #> $vz.inf.pred$selection
 #> list()
 #> 
+#> $vz.inf.pred$by_route
+#> list()
+#> 
 #> $vz.inf.pred$historical_names
 #> [1] "vz.pred"
 #> 
@@ -12381,6 +13116,9 @@ get.interval.cols()
 #> $vz.int.inf.obs$selection
 #> list()
 #> 
+#> $vz.int.inf.obs$by_route
+#> list()
+#> 
 #> 
 #> $vz.int.inf.pred
 #> $vz.int.inf.pred$FUN
@@ -12433,6 +13171,9 @@ get.interval.cols()
 #> $vz.int.inf.pred$selection
 #> list()
 #> 
+#> $vz.int.inf.pred$by_route
+#> list()
+#> 
 #> 
 #> $vz.iv.inf.obs
 #> $vz.iv.inf.obs$FUN
@@ -12468,10 +13209,10 @@ get.interval.cols()
 #> [1] "interval"
 #> 
 #> $vz.iv.inf.obs$pptestcd_cdisc
-#> [1] "VZVO"
+#> [1] "VZO"
 #> 
 #> $vz.iv.inf.obs$pptest_cdisc
-#> [1] "Vz (for IV dosing, AUCinf,obs)"
+#> [1] "Vz Obs"
 #> 
 #> $vz.iv.inf.obs$formula
 #> [1] "$V_{z,\\text{iv,obs}} = \\frac{CL_{\\text{iv,obs}}}{\\lambda_z}$"
@@ -12483,6 +13224,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $vz.iv.inf.obs$selection
+#> list()
+#> 
+#> $vz.iv.inf.obs$by_route
 #> list()
 #> 
 #> $vz.iv.inf.obs$historical_names
@@ -12523,10 +13267,10 @@ get.interval.cols()
 #> [1] "interval"
 #> 
 #> $vz.iv.inf.pred$pptestcd_cdisc
-#> [1] "VZVP"
+#> [1] "VZP"
 #> 
 #> $vz.iv.inf.pred$pptest_cdisc
-#> [1] "Vz (for IV dosing, AUCinf,pred)"
+#> [1] "Vz Pred"
 #> 
 #> $vz.iv.inf.pred$formula
 #> [1] "$V_{z,\\text{iv,pred}} = \\frac{CL_{\\text{iv,pred}}}{\\lambda_z}$"
@@ -12538,6 +13282,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $vz.iv.inf.pred$selection
+#> list()
+#> 
+#> $vz.iv.inf.pred$by_route
 #> list()
 #> 
 #> $vz.iv.inf.pred$historical_names
@@ -12595,6 +13342,9 @@ get.interval.cols()
 #> $vz.ivint.inf.pred$selection
 #> list()
 #> 
+#> $vz.ivint.inf.pred$by_route
+#> list()
+#> 
 #> 
 #> $vz.ivint.inf.obs
 #> $vz.ivint.inf.obs$FUN
@@ -12645,6 +13395,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $vz.ivint.inf.obs$selection
+#> list()
+#> 
+#> $vz.ivint.inf.obs$by_route
 #> list()
 #> 
 #> 
@@ -12714,6 +13467,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $vss.inf.obs$selection
+#> list()
+#> 
+#> $vss.inf.obs$by_route
 #> list()
 #> 
 #> $vss.inf.obs$historical_names
@@ -12788,6 +13544,9 @@ get.interval.cols()
 #> $vss.inf.pred$selection
 #> list()
 #> 
+#> $vss.inf.pred$by_route
+#> list()
+#> 
 #> $vss.inf.pred$historical_names
 #> [1] "vss.pred"
 #> 
@@ -12845,6 +13604,21 @@ get.interval.cols()
 #> 
 #> $vss.iv.inf.obs$selection
 #> list()
+#> 
+#> $vss.iv.inf.obs$by_route
+#> $vss.iv.inf.obs$by_route$iv_bolus
+#> $vss.iv.inf.obs$by_route$iv_bolus$formalsmap
+#> $vss.iv.inf.obs$by_route$iv_bolus$formalsmap$cl
+#> [1] "cl.iv.inf.obs"
+#> 
+#> $vss.iv.inf.obs$by_route$iv_bolus$formalsmap$mrt
+#> [1] "mrt.iv.inf.obs"
+#> 
+#> 
+#> $vss.iv.inf.obs$by_route$iv_bolus$depends
+#> [1] "cl.iv.inf.obs"  "mrt.iv.inf.obs"
+#> 
+#> 
 #> 
 #> $vss.iv.inf.obs$historical_names
 #> [1] "vss.iv.obs"
@@ -12904,6 +13678,21 @@ get.interval.cols()
 #> $vss.iv.inf.pred$selection
 #> list()
 #> 
+#> $vss.iv.inf.pred$by_route
+#> $vss.iv.inf.pred$by_route$iv_bolus
+#> $vss.iv.inf.pred$by_route$iv_bolus$formalsmap
+#> $vss.iv.inf.pred$by_route$iv_bolus$formalsmap$cl
+#> [1] "cl.iv.inf.pred"
+#> 
+#> $vss.iv.inf.pred$by_route$iv_bolus$formalsmap$mrt
+#> [1] "mrt.iv.inf.pred"
+#> 
+#> 
+#> $vss.iv.inf.pred$by_route$iv_bolus$depends
+#> [1] "cl.iv.inf.pred"  "mrt.iv.inf.pred"
+#> 
+#> 
+#> 
 #> $vss.iv.inf.pred$historical_names
 #> [1] "vss.iv.pred"
 #> 
@@ -12960,6 +13749,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $vss.md.inf.obs$selection
+#> list()
+#> 
+#> $vss.md.inf.obs$by_route
 #> list()
 #> 
 #> $vss.md.inf.obs$historical_names
@@ -13020,6 +13812,9 @@ get.interval.cols()
 #> $vss.md.inf.pred$selection
 #> list()
 #> 
+#> $vss.md.inf.pred$by_route
+#> list()
+#> 
 #> $vss.md.inf.pred$historical_names
 #> [1] "vss.md.pred"
 #> 
@@ -13077,6 +13872,21 @@ get.interval.cols()
 #> 
 #> $vss.ivmd.inf.obs$selection
 #> list()
+#> 
+#> $vss.ivmd.inf.obs$by_route
+#> $vss.ivmd.inf.obs$by_route$iv_bolus
+#> $vss.ivmd.inf.obs$by_route$iv_bolus$formalsmap
+#> $vss.ivmd.inf.obs$by_route$iv_bolus$formalsmap$cl
+#> [1] "cl.ivint.inf.obs"
+#> 
+#> $vss.ivmd.inf.obs$by_route$iv_bolus$formalsmap$mrt
+#> [1] "mrt.ivmd.inf.obs"
+#> 
+#> 
+#> $vss.ivmd.inf.obs$by_route$iv_bolus$depends
+#> [1] "cl.ivint.inf.obs" "mrt.ivmd.inf.obs"
+#> 
+#> 
 #> 
 #> $vss.ivmd.inf.obs$historical_names
 #> [1] "vss.ivmd.obs"
@@ -13136,6 +13946,21 @@ get.interval.cols()
 #> $vss.ivmd.inf.pred$selection
 #> list()
 #> 
+#> $vss.ivmd.inf.pred$by_route
+#> $vss.ivmd.inf.pred$by_route$iv_bolus
+#> $vss.ivmd.inf.pred$by_route$iv_bolus$formalsmap
+#> $vss.ivmd.inf.pred$by_route$iv_bolus$formalsmap$cl
+#> [1] "cl.ivint.inf.pred"
+#> 
+#> $vss.ivmd.inf.pred$by_route$iv_bolus$formalsmap$mrt
+#> [1] "mrt.ivmd.inf.pred"
+#> 
+#> 
+#> $vss.ivmd.inf.pred$by_route$iv_bolus$depends
+#> [1] "cl.ivint.inf.pred" "mrt.ivmd.inf.pred"
+#> 
+#> 
+#> 
 #> $vss.ivmd.inf.pred$historical_names
 #> [1] "vss.ivmd.pred"
 #> 
@@ -13194,6 +14019,9 @@ get.interval.cols()
 #> $vss.int.inf.obs$selection
 #> list()
 #> 
+#> $vss.int.inf.obs$by_route
+#> list()
+#> 
 #> 
 #> $vss.int.inf.pred
 #> $vss.int.inf.pred$FUN
@@ -13247,6 +14075,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $vss.int.inf.pred$selection
+#> list()
+#> 
+#> $vss.int.inf.pred$by_route
 #> list()
 #> 
 #> 
@@ -13304,6 +14135,9 @@ get.interval.cols()
 #> $vss.ivint.inf.pred$selection
 #> list()
 #> 
+#> $vss.ivint.inf.pred$by_route
+#> list()
+#> 
 #> 
 #> $vss.ivint.inf.obs
 #> $vss.ivint.inf.obs$FUN
@@ -13359,6 +14193,9 @@ get.interval.cols()
 #> $vss.ivint.inf.obs$selection
 #> list()
 #> 
+#> $vss.ivint.inf.obs$by_route
+#> list()
+#> 
 #> 
 #> $cav.int.inf.obs
 #> $cav.int.inf.obs$FUN
@@ -13409,6 +14246,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $cav.int.inf.obs$selection
+#> list()
+#> 
+#> $cav.int.inf.obs$by_route
 #> list()
 #> 
 #> 
@@ -13463,6 +14303,9 @@ get.interval.cols()
 #> $cav.int.inf.pred$selection
 #> list()
 #> 
+#> $cav.int.inf.pred$by_route
+#> list()
+#> 
 #> 
 #> $cav.ivint.inf.obs
 #> $cav.ivint.inf.obs$FUN
@@ -13515,6 +14358,9 @@ get.interval.cols()
 #> $cav.ivint.inf.obs$selection
 #> list()
 #> 
+#> $cav.ivint.inf.obs$by_route
+#> list()
+#> 
 #> 
 #> $cav.ivint.inf.pred
 #> $cav.ivint.inf.pred$FUN
@@ -13565,6 +14411,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $cav.ivint.inf.pred$selection
+#> list()
+#> 
+#> $cav.ivint.inf.pred$by_route
 #> list()
 #> 
 #> 
@@ -13628,6 +14477,9 @@ get.interval.cols()
 #> [1] "parameter_ratio"
 #> 
 #> 
+#> $ratio.aucinf.obs$by_route
+#> list()
+#> 
 #> 
 #> $ratio.aucinf.pred
 #> $ratio.aucinf.pred$FUN
@@ -13689,6 +14541,9 @@ get.interval.cols()
 #> [1] "parameter_ratio"
 #> 
 #> 
+#> $ratio.aucinf.pred$by_route
+#> list()
+#> 
 #> 
 #> $thalf.eff.inf.obs
 #> $thalf.eff.inf.obs$FUN
@@ -13739,6 +14594,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $thalf.eff.inf.obs$selection
+#> list()
+#> 
+#> $thalf.eff.inf.obs$by_route
 #> list()
 #> 
 #> $thalf.eff.inf.obs$historical_names
@@ -13796,6 +14654,9 @@ get.interval.cols()
 #> $thalf.eff.inf.pred$selection
 #> list()
 #> 
+#> $thalf.eff.inf.pred$by_route
+#> list()
+#> 
 #> $thalf.eff.inf.pred$historical_names
 #> [1] "thalf.eff.pred"
 #> 
@@ -13851,6 +14712,9 @@ get.interval.cols()
 #> $thalf.eff.int.inf.pred$selection
 #> list()
 #> 
+#> $thalf.eff.int.inf.pred$by_route
+#> list()
+#> 
 #> 
 #> $thalf.eff.int.inf.obs
 #> $thalf.eff.int.inf.obs$FUN
@@ -13903,6 +14767,9 @@ get.interval.cols()
 #> $thalf.eff.int.inf.obs$selection
 #> list()
 #> 
+#> $thalf.eff.int.inf.obs$by_route
+#> list()
+#> 
 #> 
 #> $thalf.eff.iv.inf.obs
 #> $thalf.eff.iv.inf.obs$FUN
@@ -13953,6 +14820,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $thalf.eff.iv.inf.obs$selection
+#> list()
+#> 
+#> $thalf.eff.iv.inf.obs$by_route
 #> list()
 #> 
 #> $thalf.eff.iv.inf.obs$historical_names
@@ -14010,6 +14880,9 @@ get.interval.cols()
 #> $thalf.eff.iv.inf.pred$selection
 #> list()
 #> 
+#> $thalf.eff.iv.inf.pred$by_route
+#> list()
+#> 
 #> $thalf.eff.iv.inf.pred$historical_names
 #> [1] "thalf.eff.iv.pred"
 #> 
@@ -14065,6 +14938,9 @@ get.interval.cols()
 #> $thalf.eff.ivint.inf.pred$selection
 #> list()
 #> 
+#> $thalf.eff.ivint.inf.pred$by_route
+#> list()
+#> 
 #> 
 #> $thalf.eff.ivint.inf.obs
 #> $thalf.eff.ivint.inf.obs$FUN
@@ -14117,6 +14993,9 @@ get.interval.cols()
 #> $thalf.eff.ivint.inf.obs$selection
 #> list()
 #> 
+#> $thalf.eff.ivint.inf.obs$by_route
+#> list()
+#> 
 #> 
 #> $kel.inf.obs
 #> $kel.inf.obs$FUN
@@ -14167,6 +15046,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $kel.inf.obs$selection
+#> list()
+#> 
+#> $kel.inf.obs$by_route
 #> list()
 #> 
 #> $kel.inf.obs$historical_names
@@ -14224,6 +15106,9 @@ get.interval.cols()
 #> $kel.inf.pred$selection
 #> list()
 #> 
+#> $kel.inf.pred$by_route
+#> list()
+#> 
 #> $kel.inf.pred$historical_names
 #> [1] "kel.pred"
 #> 
@@ -14277,6 +15162,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $kel.iv.inf.obs$selection
+#> list()
+#> 
+#> $kel.iv.inf.obs$by_route
 #> list()
 #> 
 #> $kel.iv.inf.obs$historical_names
@@ -14334,6 +15222,9 @@ get.interval.cols()
 #> $kel.iv.inf.pred$selection
 #> list()
 #> 
+#> $kel.iv.inf.pred$by_route
+#> list()
+#> 
 #> $kel.iv.inf.pred$historical_names
 #> [1] "kel.iv.pred"
 #> 
@@ -14389,6 +15280,9 @@ get.interval.cols()
 #> $kel.int.inf.obs$selection
 #> list()
 #> 
+#> $kel.int.inf.obs$by_route
+#> list()
+#> 
 #> 
 #> $kel.int.inf.pred
 #> $kel.int.inf.pred$FUN
@@ -14439,6 +15333,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $kel.int.inf.pred$selection
+#> list()
+#> 
+#> $kel.int.inf.pred$by_route
 #> list()
 #> 
 #> 
@@ -14493,6 +15390,9 @@ get.interval.cols()
 #> $kel.ivint.inf.pred$selection
 #> list()
 #> 
+#> $kel.ivint.inf.pred$by_route
+#> list()
+#> 
 #> 
 #> $kel.ivint.inf.obs
 #> $kel.ivint.inf.obs$FUN
@@ -14543,6 +15443,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $kel.ivint.inf.obs$selection
+#> list()
+#> 
+#> $kel.ivint.inf.obs$by_route
 #> list()
 #> 
 #> 
@@ -14600,6 +15503,9 @@ get.interval.cols()
 #> $auclast.dn$selection
 #> list()
 #> 
+#> $auclast.dn$by_route
+#> list()
+#> 
 #> 
 #> $aucall.dn
 #> $aucall.dn$FUN
@@ -14653,6 +15559,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aucall.dn$selection
+#> list()
+#> 
+#> $aucall.dn$by_route
 #> list()
 #> 
 #> 
@@ -14710,6 +15619,9 @@ get.interval.cols()
 #> $aucinf.obs.dn$selection
 #> list()
 #> 
+#> $aucinf.obs.dn$by_route
+#> list()
+#> 
 #> 
 #> $aucinf.pred.dn
 #> $aucinf.pred.dn$FUN
@@ -14763,6 +15675,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aucinf.pred.dn$selection
+#> list()
+#> 
+#> $aucinf.pred.dn$by_route
 #> list()
 #> 
 #> 
@@ -14825,6 +15740,9 @@ get.interval.cols()
 #> $aumclast.dn$selection
 #> list()
 #> 
+#> $aumclast.dn$by_route
+#> list()
+#> 
 #> 
 #> $aumcall.dn
 #> $aumcall.dn$FUN
@@ -14878,6 +15796,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aumcall.dn$selection
+#> list()
+#> 
+#> $aumcall.dn$by_route
 #> list()
 #> 
 #> 
@@ -14935,6 +15856,9 @@ get.interval.cols()
 #> $aumcinf.obs.dn$selection
 #> list()
 #> 
+#> $aumcinf.obs.dn$by_route
+#> list()
+#> 
 #> 
 #> $aumcinf.pred.dn
 #> $aumcinf.pred.dn$FUN
@@ -14988,6 +15912,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aumcinf.pred.dn$selection
+#> list()
+#> 
+#> $aumcinf.pred.dn$by_route
 #> list()
 #> 
 #> 
@@ -15045,6 +15972,9 @@ get.interval.cols()
 #> $cmax.dn$selection
 #> list()
 #> 
+#> $cmax.dn$by_route
+#> list()
+#> 
 #> 
 #> $cmin.dn
 #> $cmin.dn$FUN
@@ -15098,6 +16028,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $cmin.dn$selection
+#> list()
+#> 
+#> $cmin.dn$by_route
 #> list()
 #> 
 #> 
@@ -15155,6 +16088,9 @@ get.interval.cols()
 #> $clast.obs.dn$selection
 #> list()
 #> 
+#> $clast.obs.dn$by_route
+#> list()
+#> 
 #> 
 #> $clast.pred.dn
 #> $clast.pred.dn$FUN
@@ -15210,6 +16146,9 @@ get.interval.cols()
 #> $clast.pred.dn$selection
 #> list()
 #> 
+#> $clast.pred.dn$by_route
+#> list()
+#> 
 #> 
 #> $cav.last.dn
 #> $cav.last.dn$FUN
@@ -15263,6 +16202,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $cav.last.dn$selection
+#> list()
+#> 
+#> $cav.last.dn$by_route
 #> list()
 #> 
 #> $cav.last.dn$historical_names
@@ -15321,6 +16263,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $ctrough.dn$selection
+#> list()
+#> 
+#> $ctrough.dn$by_route
 #> list()
 #> 
 #> 
@@ -15383,6 +16328,9 @@ get.interval.cols()
 #> $ratio.aucall$selection$concept
 #> [1] "parameter_ratio"
 #> 
+#> 
+#> $ratio.aucall$by_route
+#> list()
 #> 
 #> 
 #> $ratio.aucivint.last
@@ -15448,6 +16396,9 @@ get.interval.cols()
 #> [1] "iv_bolus"
 #> 
 #> 
+#> $ratio.aucivint.last$by_route
+#> list()
+#> 
 #> 
 #> $ratio.aucivint.all
 #> $ratio.aucivint.all$FUN
@@ -15512,6 +16463,9 @@ get.interval.cols()
 #> [1] "iv_bolus"
 #> 
 #> 
+#> $ratio.aucivint.all$by_route
+#> list()
+#> 
 #> 
 #> $ratio.c0
 #> $ratio.c0$FUN
@@ -15572,6 +16526,9 @@ get.interval.cols()
 #> $ratio.c0$selection$concept
 #> [1] "parameter_ratio"
 #> 
+#> 
+#> $ratio.c0$by_route
+#> list()
 #> 
 #> 
 #> $ratio.cmin
@@ -15634,6 +16591,9 @@ get.interval.cols()
 #> [1] "parameter_ratio"
 #> 
 #> 
+#> $ratio.cmin$by_route
+#> list()
+#> 
 #> 
 #> $ratio.clast.obs
 #> $ratio.clast.obs$FUN
@@ -15694,6 +16654,9 @@ get.interval.cols()
 #> $ratio.clast.obs$selection$concept
 #> [1] "parameter_ratio"
 #> 
+#> 
+#> $ratio.clast.obs$by_route
+#> list()
 #> 
 #> 
 #> $ratio.cav.last
@@ -15756,6 +16719,9 @@ get.interval.cols()
 #> [1] "parameter_ratio"
 #> 
 #> 
+#> $ratio.cav.last$by_route
+#> list()
+#> 
 #> 
 #> $ratio.cav.int.last
 #> $ratio.cav.int.last$FUN
@@ -15816,6 +16782,9 @@ get.interval.cols()
 #> $ratio.cav.int.last$selection$concept
 #> [1] "parameter_ratio"
 #> 
+#> 
+#> $ratio.cav.int.last$by_route
+#> list()
 #> 
 #> 
 #> $ratio.cav.int.all
@@ -15878,6 +16847,9 @@ get.interval.cols()
 #> [1] "parameter_ratio"
 #> 
 #> 
+#> $ratio.cav.int.all$by_route
+#> list()
+#> 
 #> 
 #> $ratio.cav.all
 #> $ratio.cav.all$FUN
@@ -15938,6 +16910,9 @@ get.interval.cols()
 #> $ratio.cav.all$selection$concept
 #> [1] "parameter_ratio"
 #> 
+#> 
+#> $ratio.cav.all$by_route
+#> list()
 #> 
 #> 
 #> $ratio.cav.ivint.last
@@ -16000,6 +16975,9 @@ get.interval.cols()
 #> [1] "parameter_ratio"
 #> 
 #> 
+#> $ratio.cav.ivint.last$by_route
+#> list()
+#> 
 #> 
 #> $ratio.cav.ivint.all
 #> $ratio.cav.ivint.all$FUN
@@ -16060,6 +17038,9 @@ get.interval.cols()
 #> $ratio.cav.ivint.all$selection$concept
 #> [1] "parameter_ratio"
 #> 
+#> 
+#> $ratio.cav.ivint.all$by_route
+#> list()
 #> 
 #> 
 #> $ratio.ctrough
@@ -16125,6 +17106,9 @@ get.interval.cols()
 #> [1] "multiple"     "steady_state"
 #> 
 #> 
+#> $ratio.ctrough$by_route
+#> list()
+#> 
 #> 
 #> $ratio.cstart
 #> $ratio.cstart$FUN
@@ -16185,6 +17169,9 @@ get.interval.cols()
 #> $ratio.cstart$selection$concept
 #> [1] "parameter_ratio"
 #> 
+#> 
+#> $ratio.cstart$by_route
+#> list()
 #> 
 #> 
 #> $ratio.ceoi
@@ -16250,6 +17237,9 @@ get.interval.cols()
 #> [1] "iv_infusion"
 #> 
 #> 
+#> $ratio.ceoi$by_route
+#> list()
+#> 
 #> 
 #> $ratio.aucabove.predose.all
 #> $ratio.aucabove.predose.all$FUN
@@ -16310,6 +17300,9 @@ get.interval.cols()
 #> $ratio.aucabove.predose.all$selection$concept
 #> [1] "parameter_ratio"
 #> 
+#> 
+#> $ratio.aucabove.predose.all$by_route
+#> list()
 #> 
 #> 
 #> $ratio.aucabove.trough.all
@@ -16372,6 +17365,9 @@ get.interval.cols()
 #> [1] "parameter_ratio"
 #> 
 #> 
+#> $ratio.aucabove.trough.all$by_route
+#> list()
+#> 
 #> 
 #> $ratio.ae
 #> $ratio.ae$FUN
@@ -16432,6 +17428,9 @@ get.interval.cols()
 #> $ratio.ae$selection$concept
 #> [1] "parameter_ratio"
 #> 
+#> 
+#> $ratio.ae$by_route
+#> list()
 #> 
 #> 
 #> $ratio.aucivlast
@@ -16494,6 +17493,9 @@ get.interval.cols()
 #> [1] "parameter_ratio"
 #> 
 #> 
+#> $ratio.aucivlast$by_route
+#> list()
+#> 
 #> 
 #> $ratio.aucivall
 #> $ratio.aucivall$FUN
@@ -16554,6 +17556,9 @@ get.interval.cols()
 #> $ratio.aucivall$selection$concept
 #> [1] "parameter_ratio"
 #> 
+#> 
+#> $ratio.aucivall$by_route
+#> list()
 #> 
 #> 
 #> $ratio.cav.iv.last
@@ -16616,6 +17621,9 @@ get.interval.cols()
 #> [1] "parameter_ratio"
 #> 
 #> 
+#> $ratio.cav.iv.last$by_route
+#> list()
+#> 
 #> 
 #> $ratio.cav.iv.all
 #> $ratio.cav.iv.all$FUN
@@ -16676,6 +17684,9 @@ get.interval.cols()
 #> $ratio.cav.iv.all$selection$concept
 #> [1] "parameter_ratio"
 #> 
+#> 
+#> $ratio.cav.iv.all$by_route
+#> list()
 #> 
 #> 
 #> $ratio.aucint.inf.obs
@@ -16738,6 +17749,9 @@ get.interval.cols()
 #> [1] "parameter_ratio"
 #> 
 #> 
+#> $ratio.aucint.inf.obs$by_route
+#> list()
+#> 
 #> 
 #> $ratio.aucint.inf.pred
 #> $ratio.aucint.inf.pred$FUN
@@ -16798,6 +17812,9 @@ get.interval.cols()
 #> $ratio.aucint.inf.pred$selection$concept
 #> [1] "parameter_ratio"
 #> 
+#> 
+#> $ratio.aucint.inf.pred$by_route
+#> list()
 #> 
 #> 
 #> $ratio.aucivint.inf.obs
@@ -16863,6 +17880,9 @@ get.interval.cols()
 #> [1] "iv_bolus"
 #> 
 #> 
+#> $ratio.aucivint.inf.obs$by_route
+#> list()
+#> 
 #> 
 #> $ratio.aucivint.inf.pred
 #> $ratio.aucivint.inf.pred$FUN
@@ -16927,6 +17947,9 @@ get.interval.cols()
 #> [1] "iv_bolus"
 #> 
 #> 
+#> $ratio.aucivint.inf.pred$by_route
+#> list()
+#> 
 #> 
 #> $ratio.aucivinf.obs
 #> $ratio.aucivinf.obs$FUN
@@ -16987,6 +18010,9 @@ get.interval.cols()
 #> $ratio.aucivinf.obs$selection$concept
 #> [1] "parameter_ratio"
 #> 
+#> 
+#> $ratio.aucivinf.obs$by_route
+#> list()
 #> 
 #> 
 #> $ratio.aucivinf.pred
@@ -17049,6 +18075,9 @@ get.interval.cols()
 #> [1] "parameter_ratio"
 #> 
 #> 
+#> $ratio.aucivinf.pred$by_route
+#> list()
+#> 
 #> 
 #> $ratio.cav.int.inf.obs
 #> $ratio.cav.int.inf.obs$FUN
@@ -17109,6 +18138,9 @@ get.interval.cols()
 #> $ratio.cav.int.inf.obs$selection$concept
 #> [1] "parameter_ratio"
 #> 
+#> 
+#> $ratio.cav.int.inf.obs$by_route
+#> list()
 #> 
 #> 
 #> $ratio.cav.int.inf.pred
@@ -17171,6 +18203,9 @@ get.interval.cols()
 #> [1] "parameter_ratio"
 #> 
 #> 
+#> $ratio.cav.int.inf.pred$by_route
+#> list()
+#> 
 #> 
 #> $ratio.cav.ivint.inf.obs
 #> $ratio.cav.ivint.inf.obs$FUN
@@ -17231,6 +18266,9 @@ get.interval.cols()
 #> $ratio.cav.ivint.inf.obs$selection$concept
 #> [1] "parameter_ratio"
 #> 
+#> 
+#> $ratio.cav.ivint.inf.obs$by_route
+#> list()
 #> 
 #> 
 #> $ratio.cav.ivint.inf.pred
@@ -17293,6 +18331,9 @@ get.interval.cols()
 #> [1] "parameter_ratio"
 #> 
 #> 
+#> $ratio.cav.ivint.inf.pred$by_route
+#> list()
+#> 
 #> 
 #> $mr.auclast
 #> $mr.auclast$FUN
@@ -17353,6 +18394,9 @@ get.interval.cols()
 #> $mr.auclast$selection$concept
 #> [1] "metabolite_ratio"
 #> 
+#> 
+#> $mr.auclast$by_route
+#> list()
 #> 
 #> 
 #> $mr.aucall
@@ -17415,6 +18459,9 @@ get.interval.cols()
 #> [1] "metabolite_ratio"
 #> 
 #> 
+#> $mr.aucall$by_route
+#> list()
+#> 
 #> 
 #> $mr.aucint.last
 #> $mr.aucint.last$FUN
@@ -17476,6 +18523,9 @@ get.interval.cols()
 #> [1] "metabolite_ratio"
 #> 
 #> 
+#> $mr.aucint.last$by_route
+#> list()
+#> 
 #> 
 #> $mr.aucint.all
 #> $mr.aucint.all$FUN
@@ -17536,6 +18586,9 @@ get.interval.cols()
 #> $mr.aucint.all$selection$concept
 #> [1] "metabolite_ratio"
 #> 
+#> 
+#> $mr.aucint.all$by_route
+#> list()
 #> 
 #> 
 #> $mr.aucivint.last
@@ -17601,6 +18654,9 @@ get.interval.cols()
 #> [1] "iv_bolus"
 #> 
 #> 
+#> $mr.aucivint.last$by_route
+#> list()
+#> 
 #> 
 #> $mr.aucivint.all
 #> $mr.aucivint.all$FUN
@@ -17665,6 +18721,9 @@ get.interval.cols()
 #> [1] "iv_bolus"
 #> 
 #> 
+#> $mr.aucivint.all$by_route
+#> list()
+#> 
 #> 
 #> $mr.c0
 #> $mr.c0$FUN
@@ -17725,6 +18784,9 @@ get.interval.cols()
 #> $mr.c0$selection$concept
 #> [1] "metabolite_ratio"
 #> 
+#> 
+#> $mr.c0$by_route
+#> list()
 #> 
 #> 
 #> $mr.cmax
@@ -17787,6 +18849,9 @@ get.interval.cols()
 #> [1] "metabolite_ratio"
 #> 
 #> 
+#> $mr.cmax$by_route
+#> list()
+#> 
 #> 
 #> $mr.cmin
 #> $mr.cmin$FUN
@@ -17847,6 +18912,9 @@ get.interval.cols()
 #> $mr.cmin$selection$concept
 #> [1] "metabolite_ratio"
 #> 
+#> 
+#> $mr.cmin$by_route
+#> list()
 #> 
 #> 
 #> $mr.clast.obs
@@ -17909,6 +18977,9 @@ get.interval.cols()
 #> [1] "metabolite_ratio"
 #> 
 #> 
+#> $mr.clast.obs$by_route
+#> list()
+#> 
 #> 
 #> $mr.cav.last
 #> $mr.cav.last$FUN
@@ -17969,6 +19040,9 @@ get.interval.cols()
 #> $mr.cav.last$selection$concept
 #> [1] "metabolite_ratio"
 #> 
+#> 
+#> $mr.cav.last$by_route
+#> list()
 #> 
 #> 
 #> $mr.cav.int.last
@@ -18031,6 +19105,9 @@ get.interval.cols()
 #> [1] "metabolite_ratio"
 #> 
 #> 
+#> $mr.cav.int.last$by_route
+#> list()
+#> 
 #> 
 #> $mr.cav.int.all
 #> $mr.cav.int.all$FUN
@@ -18091,6 +19168,9 @@ get.interval.cols()
 #> $mr.cav.int.all$selection$concept
 #> [1] "metabolite_ratio"
 #> 
+#> 
+#> $mr.cav.int.all$by_route
+#> list()
 #> 
 #> 
 #> $mr.cav.all
@@ -18153,6 +19233,9 @@ get.interval.cols()
 #> [1] "metabolite_ratio"
 #> 
 #> 
+#> $mr.cav.all$by_route
+#> list()
+#> 
 #> 
 #> $mr.cav.ivint.last
 #> $mr.cav.ivint.last$FUN
@@ -18214,6 +19297,9 @@ get.interval.cols()
 #> [1] "metabolite_ratio"
 #> 
 #> 
+#> $mr.cav.ivint.last$by_route
+#> list()
+#> 
 #> 
 #> $mr.cav.ivint.all
 #> $mr.cav.ivint.all$FUN
@@ -18274,6 +19360,9 @@ get.interval.cols()
 #> $mr.cav.ivint.all$selection$concept
 #> [1] "metabolite_ratio"
 #> 
+#> 
+#> $mr.cav.ivint.all$by_route
+#> list()
 #> 
 #> 
 #> $mr.ctrough
@@ -18339,6 +19428,9 @@ get.interval.cols()
 #> [1] "multiple"     "steady_state"
 #> 
 #> 
+#> $mr.ctrough$by_route
+#> list()
+#> 
 #> 
 #> $mr.cstart
 #> $mr.cstart$FUN
@@ -18399,6 +19491,9 @@ get.interval.cols()
 #> $mr.cstart$selection$concept
 #> [1] "metabolite_ratio"
 #> 
+#> 
+#> $mr.cstart$by_route
+#> list()
 #> 
 #> 
 #> $mr.ceoi
@@ -18464,6 +19559,9 @@ get.interval.cols()
 #> [1] "iv_infusion"
 #> 
 #> 
+#> $mr.ceoi$by_route
+#> list()
+#> 
 #> 
 #> $mr.aucabove.predose.all
 #> $mr.aucabove.predose.all$FUN
@@ -18524,6 +19622,9 @@ get.interval.cols()
 #> $mr.aucabove.predose.all$selection$concept
 #> [1] "metabolite_ratio"
 #> 
+#> 
+#> $mr.aucabove.predose.all$by_route
+#> list()
 #> 
 #> 
 #> $mr.aucabove.trough.all
@@ -18586,6 +19687,9 @@ get.interval.cols()
 #> [1] "metabolite_ratio"
 #> 
 #> 
+#> $mr.aucabove.trough.all$by_route
+#> list()
+#> 
 #> 
 #> $mr.ae
 #> $mr.ae$FUN
@@ -18646,6 +19750,9 @@ get.interval.cols()
 #> $mr.ae$selection$concept
 #> [1] "metabolite_ratio"
 #> 
+#> 
+#> $mr.ae$by_route
+#> list()
 #> 
 #> 
 #> $mr.aucivlast
@@ -18708,6 +19815,9 @@ get.interval.cols()
 #> [1] "metabolite_ratio"
 #> 
 #> 
+#> $mr.aucivlast$by_route
+#> list()
+#> 
 #> 
 #> $mr.aucivall
 #> $mr.aucivall$FUN
@@ -18768,6 +19878,9 @@ get.interval.cols()
 #> $mr.aucivall$selection$concept
 #> [1] "metabolite_ratio"
 #> 
+#> 
+#> $mr.aucivall$by_route
+#> list()
 #> 
 #> 
 #> $mr.cav.iv.last
@@ -18830,6 +19943,9 @@ get.interval.cols()
 #> [1] "metabolite_ratio"
 #> 
 #> 
+#> $mr.cav.iv.last$by_route
+#> list()
+#> 
 #> 
 #> $mr.cav.iv.all
 #> $mr.cav.iv.all$FUN
@@ -18890,6 +20006,9 @@ get.interval.cols()
 #> $mr.cav.iv.all$selection$concept
 #> [1] "metabolite_ratio"
 #> 
+#> 
+#> $mr.cav.iv.all$by_route
+#> list()
 #> 
 #> 
 #> $mr.aucinf.obs
@@ -18952,6 +20071,9 @@ get.interval.cols()
 #> [1] "metabolite_ratio"
 #> 
 #> 
+#> $mr.aucinf.obs$by_route
+#> list()
+#> 
 #> 
 #> $mr.aucinf.pred
 #> $mr.aucinf.pred$FUN
@@ -19012,6 +20134,9 @@ get.interval.cols()
 #> $mr.aucinf.pred$selection$concept
 #> [1] "metabolite_ratio"
 #> 
+#> 
+#> $mr.aucinf.pred$by_route
+#> list()
 #> 
 #> 
 #> $mr.aucint.inf.obs
@@ -19074,6 +20199,9 @@ get.interval.cols()
 #> [1] "metabolite_ratio"
 #> 
 #> 
+#> $mr.aucint.inf.obs$by_route
+#> list()
+#> 
 #> 
 #> $mr.aucint.inf.pred
 #> $mr.aucint.inf.pred$FUN
@@ -19134,6 +20262,9 @@ get.interval.cols()
 #> $mr.aucint.inf.pred$selection$concept
 #> [1] "metabolite_ratio"
 #> 
+#> 
+#> $mr.aucint.inf.pred$by_route
+#> list()
 #> 
 #> 
 #> $mr.aucivint.inf.obs
@@ -19199,6 +20330,9 @@ get.interval.cols()
 #> [1] "iv_bolus"
 #> 
 #> 
+#> $mr.aucivint.inf.obs$by_route
+#> list()
+#> 
 #> 
 #> $mr.aucivint.inf.pred
 #> $mr.aucivint.inf.pred$FUN
@@ -19263,6 +20397,9 @@ get.interval.cols()
 #> [1] "iv_bolus"
 #> 
 #> 
+#> $mr.aucivint.inf.pred$by_route
+#> list()
+#> 
 #> 
 #> $mr.aucivinf.obs
 #> $mr.aucivinf.obs$FUN
@@ -19323,6 +20460,9 @@ get.interval.cols()
 #> $mr.aucivinf.obs$selection$concept
 #> [1] "metabolite_ratio"
 #> 
+#> 
+#> $mr.aucivinf.obs$by_route
+#> list()
 #> 
 #> 
 #> $mr.aucivinf.pred
@@ -19385,6 +20525,9 @@ get.interval.cols()
 #> [1] "metabolite_ratio"
 #> 
 #> 
+#> $mr.aucivinf.pred$by_route
+#> list()
+#> 
 #> 
 #> $mr.cav.int.inf.obs
 #> $mr.cav.int.inf.obs$FUN
@@ -19445,6 +20588,9 @@ get.interval.cols()
 #> $mr.cav.int.inf.obs$selection$concept
 #> [1] "metabolite_ratio"
 #> 
+#> 
+#> $mr.cav.int.inf.obs$by_route
+#> list()
 #> 
 #> 
 #> $mr.cav.int.inf.pred
@@ -19507,6 +20653,9 @@ get.interval.cols()
 #> [1] "metabolite_ratio"
 #> 
 #> 
+#> $mr.cav.int.inf.pred$by_route
+#> list()
+#> 
 #> 
 #> $mr.cav.ivint.inf.obs
 #> $mr.cav.ivint.inf.obs$FUN
@@ -19567,6 +20716,9 @@ get.interval.cols()
 #> $mr.cav.ivint.inf.obs$selection$concept
 #> [1] "metabolite_ratio"
 #> 
+#> 
+#> $mr.cav.ivint.inf.obs$by_route
+#> list()
 #> 
 #> 
 #> $mr.cav.ivint.inf.pred
@@ -19629,6 +20781,9 @@ get.interval.cols()
 #> [1] "metabolite_ratio"
 #> 
 #> 
+#> $mr.cav.ivint.inf.pred$by_route
+#> list()
+#> 
 #> 
 #> $adj_tobit_residual
 #> $adj_tobit_residual$FUN
@@ -19677,6 +20832,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $adj_tobit_residual$selection
+#> list()
+#> 
+#> $adj_tobit_residual$by_route
 #> list()
 #> 
 #> $adj_tobit_residual$historical_of
@@ -19746,6 +20904,9 @@ get.interval.cols()
 #> $aucint.all.dose$selection
 #> list()
 #> 
+#> $aucint.all.dose$by_route
+#> list()
+#> 
 #> $aucint.all.dose$historical_of
 #> [1] "aucint.all"
 #> 
@@ -19811,6 +20972,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aucint.inf.obs.dose$selection
+#> list()
+#> 
+#> $aucint.inf.obs.dose$by_route
 #> list()
 #> 
 #> $aucint.inf.obs.dose$historical_of
@@ -19880,6 +21044,9 @@ get.interval.cols()
 #> $aucint.inf.pred.dose$selection
 #> list()
 #> 
+#> $aucint.inf.pred.dose$by_route
+#> list()
+#> 
 #> $aucint.inf.pred.dose$historical_of
 #> [1] "aucint.inf.pred"
 #> 
@@ -19947,6 +21114,9 @@ get.interval.cols()
 #> $aucint.last.dose$selection
 #> list()
 #> 
+#> $aucint.last.dose$by_route
+#> list()
+#> 
 #> $aucint.last.dose$historical_of
 #> [1] "aucint.last"
 #> 
@@ -20003,6 +21173,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aucivpbextall$selection
+#> list()
+#> 
+#> $aucivpbextall$by_route
 #> list()
 #> 
 #> $aucivpbextall$historical_of
@@ -20063,6 +21236,9 @@ get.interval.cols()
 #> $aucivpbextinf.obs$selection
 #> list()
 #> 
+#> $aucivpbextinf.obs$by_route
+#> list()
+#> 
 #> $aucivpbextinf.obs$historical_of
 #> [1] "aucivpbext.inf.obs"
 #> 
@@ -20119,6 +21295,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aucivpbextinf.pred$selection
+#> list()
+#> 
+#> $aucivpbextinf.pred$by_route
 #> list()
 #> 
 #> $aucivpbextinf.pred$historical_of
@@ -20179,6 +21358,9 @@ get.interval.cols()
 #> $aucivpbextint.all$selection
 #> list()
 #> 
+#> $aucivpbextint.all$by_route
+#> list()
+#> 
 #> $aucivpbextint.all$historical_of
 #> [1] "aucivpbext.int.all"
 #> 
@@ -20235,6 +21417,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aucivpbextint.last$selection
+#> list()
+#> 
+#> $aucivpbextint.last$by_route
 #> list()
 #> 
 #> $aucivpbextint.last$historical_of
@@ -20295,6 +21480,9 @@ get.interval.cols()
 #> $aucivpbextlast$selection
 #> list()
 #> 
+#> $aucivpbextlast$by_route
+#> list()
+#> 
 #> $aucivpbextlast$historical_of
 #> [1] "aucivpbext.last"
 #> 
@@ -20350,6 +21538,9 @@ get.interval.cols()
 #> $aucpext.obs$selection
 #> list()
 #> 
+#> $aucpext.obs$by_route
+#> list()
+#> 
 #> $aucpext.obs$historical_of
 #> [1] "aucpext.inf.obs"
 #> 
@@ -20403,6 +21594,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aucpext.pred$selection
+#> list()
+#> 
+#> $aucpext.pred$by_route
 #> list()
 #> 
 #> $aucpext.pred$historical_of
@@ -20472,6 +21666,9 @@ get.interval.cols()
 #> $aumcint.all.dose$selection
 #> list()
 #> 
+#> $aumcint.all.dose$by_route
+#> list()
+#> 
 #> $aumcint.all.dose$historical_of
 #> [1] "aumcint.all"
 #> 
@@ -20537,6 +21734,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $aumcint.inf.obs.dose$selection
+#> list()
+#> 
+#> $aumcint.inf.obs.dose$by_route
 #> list()
 #> 
 #> $aumcint.inf.obs.dose$historical_of
@@ -20606,6 +21806,9 @@ get.interval.cols()
 #> $aumcint.inf.pred.dose$selection
 #> list()
 #> 
+#> $aumcint.inf.pred.dose$by_route
+#> list()
+#> 
 #> $aumcint.inf.pred.dose$historical_of
 #> [1] "aumcint.inf.pred"
 #> 
@@ -20673,6 +21876,9 @@ get.interval.cols()
 #> $aumcint.last.dose$selection
 #> list()
 #> 
+#> $aumcint.last.dose$by_route
+#> list()
+#> 
 #> $aumcint.last.dose$historical_of
 #> [1] "aumcint.last"
 #> 
@@ -20726,6 +21932,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $cav$selection
+#> list()
+#> 
+#> $cav$by_route
 #> list()
 #> 
 #> $cav$historical_of
@@ -20786,6 +21995,9 @@ get.interval.cols()
 #> $cav.dn$selection
 #> list()
 #> 
+#> $cav.dn$by_route
+#> list()
+#> 
 #> $cav.dn$historical_of
 #> [1] "cav.last.dn"
 #> 
@@ -20841,6 +22053,9 @@ get.interval.cols()
 #> $cl.iv.obs$selection
 #> list()
 #> 
+#> $cl.iv.obs$by_route
+#> list()
+#> 
 #> $cl.iv.obs$historical_of
 #> [1] "cl.iv.inf.obs"
 #> 
@@ -20894,6 +22109,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $cl.iv.pred$selection
+#> list()
+#> 
+#> $cl.iv.pred$by_route
 #> list()
 #> 
 #> $cl.iv.pred$historical_of
@@ -20965,6 +22183,9 @@ get.interval.cols()
 #> $cl.obs$selection
 #> list()
 #> 
+#> $cl.obs$by_route
+#> list()
+#> 
 #> $cl.obs$historical_of
 #> [1] "cl.inf.obs"
 #> 
@@ -21034,6 +22255,9 @@ get.interval.cols()
 #> $cl.pred$selection
 #> list()
 #> 
+#> $cl.pred$by_route
+#> list()
+#> 
 #> $cl.pred$historical_of
 #> [1] "cl.inf.pred"
 #> 
@@ -21094,6 +22318,9 @@ get.interval.cols()
 #> $clr.obs$selection$secondary
 #> [1] TRUE
 #> 
+#> 
+#> $clr.obs$by_route
+#> list()
 #> 
 #> $clr.obs$historical_of
 #> [1] "clr.inf.obs"
@@ -21156,6 +22383,9 @@ get.interval.cols()
 #> [1] TRUE
 #> 
 #> 
+#> $clr.pred$by_route
+#> list()
+#> 
 #> $clr.pred$historical_of
 #> [1] "clr.inf.pred"
 #> 
@@ -21209,6 +22439,9 @@ get.interval.cols()
 #> $count_conc$selection
 #> list()
 #> 
+#> $count_conc$by_route
+#> list()
+#> 
 #> $count_conc$historical_of
 #> [1] "count.conc"
 #> 
@@ -21260,6 +22493,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $count_conc_measured$selection
+#> list()
+#> 
+#> $count_conc_measured$by_route
 #> list()
 #> 
 #> $count_conc_measured$historical_of
@@ -21336,6 +22572,9 @@ get.interval.cols()
 #> [1] TRUE
 #> 
 #> 
+#> $f.int.obs$by_route
+#> list()
+#> 
 #> $f.int.obs$historical_of
 #> [1] "f.int.inf.obs"
 #> 
@@ -21409,6 +22648,9 @@ get.interval.cols()
 #> $f.int.pred$selection$secondary
 #> [1] TRUE
 #> 
+#> 
+#> $f.int.pred$by_route
+#> list()
 #> 
 #> $f.int.pred$historical_of
 #> [1] "f.int.inf.pred"
@@ -21484,6 +22726,9 @@ get.interval.cols()
 #> [1] TRUE
 #> 
 #> 
+#> $f.obs$by_route
+#> list()
+#> 
 #> $f.obs$historical_of
 #> [1] "f.inf.obs"
 #> 
@@ -21558,6 +22803,9 @@ get.interval.cols()
 #> [1] TRUE
 #> 
 #> 
+#> $f.pred$by_route
+#> list()
+#> 
 #> $f.pred$historical_of
 #> [1] "f.inf.pred"
 #> 
@@ -21611,6 +22859,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $kel.iv.obs$selection
+#> list()
+#> 
+#> $kel.iv.obs$by_route
 #> list()
 #> 
 #> $kel.iv.obs$historical_of
@@ -21668,6 +22919,9 @@ get.interval.cols()
 #> $kel.iv.pred$selection
 #> list()
 #> 
+#> $kel.iv.pred$by_route
+#> list()
+#> 
 #> $kel.iv.pred$historical_of
 #> [1] "kel.iv.inf.pred"
 #> 
@@ -21721,6 +22975,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $kel.obs$selection
+#> list()
+#> 
+#> $kel.obs$by_route
 #> list()
 #> 
 #> $kel.obs$historical_of
@@ -21778,6 +23035,9 @@ get.interval.cols()
 #> $kel.pred$selection
 #> list()
 #> 
+#> $kel.pred$by_route
+#> list()
+#> 
 #> $kel.pred$historical_of
 #> [1] "kel.inf.pred"
 #> 
@@ -21829,6 +23089,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $lambda.z.n.points_blq$selection
+#> list()
+#> 
+#> $lambda.z.n.points_blq$by_route
 #> list()
 #> 
 #> $lambda.z.n.points_blq$historical_of
@@ -21889,6 +23152,21 @@ get.interval.cols()
 #> $mrt.iv.obs$selection
 #> list()
 #> 
+#> $mrt.iv.obs$by_route
+#> $mrt.iv.obs$by_route$iv_bolus
+#> $mrt.iv.obs$by_route$iv_bolus$formalsmap
+#> $mrt.iv.obs$by_route$iv_bolus$formalsmap$auc
+#> [1] "aucivinf.obs"
+#> 
+#> $mrt.iv.obs$by_route$iv_bolus$formalsmap$aumc
+#> [1] "aumcivinf.obs"
+#> 
+#> 
+#> $mrt.iv.obs$by_route$iv_bolus$depends
+#> [1] "aucivinf.obs"  "aumcivinf.obs"
+#> 
+#> 
+#> 
 #> $mrt.iv.obs$historical_of
 #> [1] "mrt.iv.inf.obs"
 #> 
@@ -21946,6 +23224,21 @@ get.interval.cols()
 #> 
 #> $mrt.iv.pred$selection
 #> list()
+#> 
+#> $mrt.iv.pred$by_route
+#> $mrt.iv.pred$by_route$iv_bolus
+#> $mrt.iv.pred$by_route$iv_bolus$formalsmap
+#> $mrt.iv.pred$by_route$iv_bolus$formalsmap$auc
+#> [1] "aucivinf.pred"
+#> 
+#> $mrt.iv.pred$by_route$iv_bolus$formalsmap$aumc
+#> [1] "aumcivinf.pred"
+#> 
+#> 
+#> $mrt.iv.pred$by_route$iv_bolus$depends
+#> [1] "aucivinf.pred"  "aumcivinf.pred"
+#> 
+#> 
 #> 
 #> $mrt.iv.pred$historical_of
 #> [1] "mrt.iv.inf.pred"
@@ -22008,6 +23301,24 @@ get.interval.cols()
 #> $mrt.ivmd.obs$selection
 #> $mrt.ivmd.obs$selection$dosing
 #> [1] "steady_state"
+#> 
+#> 
+#> $mrt.ivmd.obs$by_route
+#> $mrt.ivmd.obs$by_route$iv_bolus
+#> $mrt.ivmd.obs$by_route$iv_bolus$formalsmap
+#> $mrt.ivmd.obs$by_route$iv_bolus$formalsmap$auctau
+#> [1] "aucivint.inf.obs"
+#> 
+#> $mrt.ivmd.obs$by_route$iv_bolus$formalsmap$aumctau
+#> [1] "aumcivint.inf.obs"
+#> 
+#> $mrt.ivmd.obs$by_route$iv_bolus$formalsmap$aucinf
+#> [1] "aucivinf.obs"
+#> 
+#> 
+#> $mrt.ivmd.obs$by_route$iv_bolus$depends
+#> [1] "aucivint.inf.obs"  "aumcivint.inf.obs" "aucivinf.obs"     
+#> 
 #> 
 #> 
 #> $mrt.ivmd.obs$historical_of
@@ -22073,6 +23384,24 @@ get.interval.cols()
 #> [1] "steady_state"
 #> 
 #> 
+#> $mrt.ivmd.pred$by_route
+#> $mrt.ivmd.pred$by_route$iv_bolus
+#> $mrt.ivmd.pred$by_route$iv_bolus$formalsmap
+#> $mrt.ivmd.pred$by_route$iv_bolus$formalsmap$auctau
+#> [1] "aucivint.inf.pred"
+#> 
+#> $mrt.ivmd.pred$by_route$iv_bolus$formalsmap$aumctau
+#> [1] "aumcivint.inf.pred"
+#> 
+#> $mrt.ivmd.pred$by_route$iv_bolus$formalsmap$aucinf
+#> [1] "aucivinf.pred"
+#> 
+#> 
+#> $mrt.ivmd.pred$by_route$iv_bolus$depends
+#> [1] "aucivint.inf.pred"  "aumcivint.inf.pred" "aucivinf.pred"     
+#> 
+#> 
+#> 
 #> $mrt.ivmd.pred$historical_of
 #> [1] "mrt.ivmd.inf.pred"
 #> 
@@ -22136,6 +23465,9 @@ get.interval.cols()
 #> [1] "steady_state"
 #> 
 #> 
+#> $mrt.md.obs$by_route
+#> list()
+#> 
 #> $mrt.md.obs$historical_of
 #> [1] "mrt.md.inf.obs"
 #> 
@@ -22198,6 +23530,9 @@ get.interval.cols()
 #> $mrt.md.pred$selection$dosing
 #> [1] "steady_state"
 #> 
+#> 
+#> $mrt.md.pred$by_route
+#> list()
 #> 
 #> $mrt.md.pred$historical_of
 #> [1] "mrt.md.inf.pred"
@@ -22269,6 +23604,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $mrt.obs$selection
+#> list()
+#> 
+#> $mrt.obs$by_route
 #> list()
 #> 
 #> $mrt.obs$historical_of
@@ -22343,6 +23681,9 @@ get.interval.cols()
 #> $mrt.pred$selection
 #> list()
 #> 
+#> $mrt.pred$by_route
+#> list()
+#> 
 #> $mrt.pred$historical_of
 #> [1] "mrt.inf.pred"
 #> 
@@ -22396,6 +23737,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $thalf.eff.iv.obs$selection
+#> list()
+#> 
+#> $thalf.eff.iv.obs$by_route
 #> list()
 #> 
 #> $thalf.eff.iv.obs$historical_of
@@ -22453,6 +23797,9 @@ get.interval.cols()
 #> $thalf.eff.iv.pred$selection
 #> list()
 #> 
+#> $thalf.eff.iv.pred$by_route
+#> list()
+#> 
 #> $thalf.eff.iv.pred$historical_of
 #> [1] "thalf.eff.iv.inf.pred"
 #> 
@@ -22506,6 +23853,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $thalf.eff.obs$selection
+#> list()
+#> 
+#> $thalf.eff.obs$by_route
 #> list()
 #> 
 #> $thalf.eff.obs$historical_of
@@ -22563,6 +23913,9 @@ get.interval.cols()
 #> $thalf.eff.pred$selection
 #> list()
 #> 
+#> $thalf.eff.pred$by_route
+#> list()
+#> 
 #> $thalf.eff.pred$historical_of
 #> [1] "thalf.eff.inf.pred"
 #> 
@@ -22616,6 +23969,9 @@ get.interval.cols()
 #> $time_above$selection
 #> list()
 #> 
+#> $time_above$by_route
+#> list()
+#> 
 #> $time_above$historical_of
 #> [1] "time.above"
 #> 
@@ -22667,6 +24023,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $tobit_residual$selection
+#> list()
+#> 
+#> $tobit_residual$by_route
 #> list()
 #> 
 #> $tobit_residual$historical_of
@@ -22727,6 +24086,21 @@ get.interval.cols()
 #> $vss.iv.obs$selection
 #> list()
 #> 
+#> $vss.iv.obs$by_route
+#> $vss.iv.obs$by_route$iv_bolus
+#> $vss.iv.obs$by_route$iv_bolus$formalsmap
+#> $vss.iv.obs$by_route$iv_bolus$formalsmap$cl
+#> [1] "cl.iv.inf.obs"
+#> 
+#> $vss.iv.obs$by_route$iv_bolus$formalsmap$mrt
+#> [1] "mrt.iv.inf.obs"
+#> 
+#> 
+#> $vss.iv.obs$by_route$iv_bolus$depends
+#> [1] "cl.iv.inf.obs"  "mrt.iv.inf.obs"
+#> 
+#> 
+#> 
 #> $vss.iv.obs$historical_of
 #> [1] "vss.iv.inf.obs"
 #> 
@@ -22784,6 +24158,21 @@ get.interval.cols()
 #> 
 #> $vss.iv.pred$selection
 #> list()
+#> 
+#> $vss.iv.pred$by_route
+#> $vss.iv.pred$by_route$iv_bolus
+#> $vss.iv.pred$by_route$iv_bolus$formalsmap
+#> $vss.iv.pred$by_route$iv_bolus$formalsmap$cl
+#> [1] "cl.iv.inf.pred"
+#> 
+#> $vss.iv.pred$by_route$iv_bolus$formalsmap$mrt
+#> [1] "mrt.iv.inf.pred"
+#> 
+#> 
+#> $vss.iv.pred$by_route$iv_bolus$depends
+#> [1] "cl.iv.inf.pred"  "mrt.iv.inf.pred"
+#> 
+#> 
 #> 
 #> $vss.iv.pred$historical_of
 #> [1] "vss.iv.inf.pred"
@@ -22843,6 +24232,21 @@ get.interval.cols()
 #> $vss.ivmd.obs$selection
 #> list()
 #> 
+#> $vss.ivmd.obs$by_route
+#> $vss.ivmd.obs$by_route$iv_bolus
+#> $vss.ivmd.obs$by_route$iv_bolus$formalsmap
+#> $vss.ivmd.obs$by_route$iv_bolus$formalsmap$cl
+#> [1] "cl.ivint.inf.obs"
+#> 
+#> $vss.ivmd.obs$by_route$iv_bolus$formalsmap$mrt
+#> [1] "mrt.ivmd.inf.obs"
+#> 
+#> 
+#> $vss.ivmd.obs$by_route$iv_bolus$depends
+#> [1] "cl.ivint.inf.obs" "mrt.ivmd.inf.obs"
+#> 
+#> 
+#> 
 #> $vss.ivmd.obs$historical_of
 #> [1] "vss.ivmd.inf.obs"
 #> 
@@ -22900,6 +24304,21 @@ get.interval.cols()
 #> 
 #> $vss.ivmd.pred$selection
 #> list()
+#> 
+#> $vss.ivmd.pred$by_route
+#> $vss.ivmd.pred$by_route$iv_bolus
+#> $vss.ivmd.pred$by_route$iv_bolus$formalsmap
+#> $vss.ivmd.pred$by_route$iv_bolus$formalsmap$cl
+#> [1] "cl.ivint.inf.pred"
+#> 
+#> $vss.ivmd.pred$by_route$iv_bolus$formalsmap$mrt
+#> [1] "mrt.ivmd.inf.pred"
+#> 
+#> 
+#> $vss.ivmd.pred$by_route$iv_bolus$depends
+#> [1] "cl.ivint.inf.pred" "mrt.ivmd.inf.pred"
+#> 
+#> 
 #> 
 #> $vss.ivmd.pred$historical_of
 #> [1] "vss.ivmd.inf.pred"
@@ -22959,6 +24378,9 @@ get.interval.cols()
 #> $vss.md.obs$selection
 #> list()
 #> 
+#> $vss.md.obs$by_route
+#> list()
+#> 
 #> $vss.md.obs$historical_of
 #> [1] "vss.md.inf.obs"
 #> 
@@ -23015,6 +24437,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $vss.md.pred$selection
+#> list()
+#> 
+#> $vss.md.pred$by_route
 #> list()
 #> 
 #> $vss.md.pred$historical_of
@@ -23089,6 +24514,9 @@ get.interval.cols()
 #> $vss.obs$selection
 #> list()
 #> 
+#> $vss.obs$by_route
+#> list()
+#> 
 #> $vss.obs$historical_of
 #> [1] "vss.inf.obs"
 #> 
@@ -23161,6 +24589,9 @@ get.interval.cols()
 #> $vss.pred$selection
 #> list()
 #> 
+#> $vss.pred$by_route
+#> list()
+#> 
 #> $vss.pred$historical_of
 #> [1] "vss.inf.pred"
 #> 
@@ -23199,10 +24630,10 @@ get.interval.cols()
 #> [1] "interval"
 #> 
 #> $vz.iv.obs$pptestcd_cdisc
-#> [1] "VZVO"
+#> [1] "VZO"
 #> 
 #> $vz.iv.obs$pptest_cdisc
-#> [1] "Vz (for IV dosing, AUCinf,obs)"
+#> [1] "Vz Obs"
 #> 
 #> $vz.iv.obs$formula
 #> [1] "$V_{z,\\text{iv,obs}} = \\frac{CL_{\\text{iv,obs}}}{\\lambda_z}$"
@@ -23214,6 +24645,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $vz.iv.obs$selection
+#> list()
+#> 
+#> $vz.iv.obs$by_route
 #> list()
 #> 
 #> $vz.iv.obs$historical_of
@@ -23254,10 +24688,10 @@ get.interval.cols()
 #> [1] "interval"
 #> 
 #> $vz.iv.pred$pptestcd_cdisc
-#> [1] "VZVP"
+#> [1] "VZP"
 #> 
 #> $vz.iv.pred$pptest_cdisc
-#> [1] "Vz (for IV dosing, AUCinf,pred)"
+#> [1] "Vz Pred"
 #> 
 #> $vz.iv.pred$formula
 #> [1] "$V_{z,\\text{iv,pred}} = \\frac{CL_{\\text{iv,pred}}}{\\lambda_z}$"
@@ -23269,6 +24703,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $vz.iv.pred$selection
+#> list()
+#> 
+#> $vz.iv.pred$by_route
 #> list()
 #> 
 #> $vz.iv.pred$historical_of
@@ -23340,6 +24777,9 @@ get.interval.cols()
 #> $vz.obs$selection
 #> list()
 #> 
+#> $vz.obs$by_route
+#> list()
+#> 
 #> $vz.obs$historical_of
 #> [1] "vz.inf.obs"
 #> 
@@ -23407,6 +24847,9 @@ get.interval.cols()
 #> [1] "uncommon"
 #> 
 #> $vz.pred$selection
+#> list()
+#> 
+#> $vz.pred$by_route
 #> list()
 #> 
 #> $vz.pred$historical_of
